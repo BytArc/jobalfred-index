@@ -6,7 +6,7 @@
    "hq": "US",
    "gdp_rank": 1,
    "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "3M",
@@ -4015,7 +4015,7 @@
    "hq": "CN",
    "gdp_rank": 2,
    "source": "https://en.wikipedia.org/wiki/SSE_50_Index",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "China Petroleum & Chemical Corporation",
@@ -4409,7 +4409,7 @@
    "hq": "DE",
    "gdp_rank": 3,
    "source": "https://en.wikipedia.org/wiki/DAX",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Adidas",
@@ -4720,7 +4720,7 @@
    "hq": "JP",
    "gdp_rank": 4,
    "source": "https://en.wikipedia.org/wiki/Nikkei_225",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "ANA Holdings",
@@ -5538,11 +5538,11 @@
     {
      "name": "MS&AD Insurance Group",
      "wiki": "MS&AD_Insurance_Group",
+     "domain": "ms-ad-hd.com",
+     "hq": "JP",
      "aliases": [
       "MS&AD Insurance"
      ],
-     "domain": "ms-ad-hd.com",
-     "hq": "JP",
      "checked": "2026-11-11"
     },
     {
@@ -6158,11 +6158,11 @@
     {
      "name": "Seven & I Holdings Co.",
      "wiki": "Seven_&_I_Holdings_Co.",
+     "domain": "7andi.com",
+     "hq": "JP",
      "aliases": [
       "Seven & I"
      ],
-     "domain": "7andi.com",
-     "hq": "JP",
      "checked": "2026-11-11"
     },
     {
@@ -6405,11 +6405,11 @@
     {
      "name": "Mitsui & Co.",
      "wiki": "Mitsui_&_Co.",
+     "domain": "mitsui.com",
+     "hq": "JP",
      "aliases": [
       "Mitsui"
      ],
-     "domain": "mitsui.com",
-     "hq": "JP",
      "checked": "2026-11-11"
     },
     {
@@ -6440,7 +6440,7 @@
    "hq": "IN",
    "gdp_rank": 5,
    "source": "https://en.wikipedia.org/wiki/NIFTY_50",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Adani Enterprises",
@@ -6821,7 +6821,7 @@
    "hq": "GB",
    "gdp_rank": 6,
    "source": "https://en.wikipedia.org/wiki/FTSE_100_Index",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "3i",
@@ -6833,21 +6833,21 @@
     {
      "name": "Aberdeen Group",
      "wiki": "Aberdeen_Group",
+     "domain": "aberdeenplc.com",
+     "hq": "GB",
      "aliases": [
       "Aberdeen"
      ],
-     "domain": "aberdeenplc.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
      "name": "Admiral Group",
      "wiki": "Admiral_Group",
+     "domain": "admiralgroup.co.uk",
+     "hq": "GB",
      "aliases": [
       "Admiral"
      ],
-     "domain": "admiralgroup.co.uk",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -6870,21 +6870,21 @@
     {
      "name": "Anglo American plc",
      "wiki": "Anglo_American_plc",
+     "domain": "angloamerican.com",
+     "hq": "GB",
      "aliases": [
       "Anglo American"
      ],
-     "domain": "angloamerican.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
      "name": "Antofagasta plc",
      "wiki": "Antofagasta_plc",
+     "domain": "antofagasta.co.uk",
+     "hq": "GB",
      "aliases": [
       "Antofagasta"
      ],
-     "domain": "antofagasta.co.uk",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -6904,11 +6904,11 @@
     {
      "name": "Autotrader Group",
      "wiki": "Autotrader_Group",
+     "domain": "autotrader.co.uk",
+     "hq": "GB",
      "aliases": [
       "Autotrader"
      ],
-     "domain": "autotrader.co.uk",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -6921,11 +6921,11 @@
     {
      "name": "Babcock International",
      "wiki": "Babcock_International",
+     "domain": "babcockinternational.com",
+     "hq": "GB",
      "aliases": [
       "Babcock"
      ],
-     "domain": "babcockinternational.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -6980,11 +6980,11 @@
     {
      "name": "BT Group",
      "wiki": "BT_Group",
+     "domain": "bt.com",
+     "hq": "GB",
      "aliases": [
       "BT"
      ],
-     "domain": "bt.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -6997,11 +6997,11 @@
     {
      "name": "Burberry Group",
      "wiki": "Burberry",
+     "domain": "burberry.com",
+     "hq": "GB",
      "aliases": [
       "Burberry"
      ],
-     "domain": "burberry.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7028,11 +7028,11 @@
     {
      "name": "Compass Group",
      "wiki": "Compass_Group",
+     "domain": "compass-group.com",
+     "hq": "GB",
      "aliases": [
       "Compass"
      ],
-     "domain": "compass-group.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7052,11 +7052,11 @@
     {
      "name": "Croda International",
      "wiki": "Croda_International",
+     "domain": "croda.com",
+     "hq": "GB",
      "aliases": [
       "Croda"
      ],
-     "domain": "croda.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7102,21 +7102,21 @@
     {
      "name": "F & C Investment Trust",
      "wiki": "F_&_C_Investment_Trust",
+     "domain": "fandc.com",
+     "hq": "GB",
      "aliases": [
       "F & C Investment"
      ],
-     "domain": "fandc.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
      "name": "Fresnillo plc",
      "wiki": "Fresnillo_plc",
+     "domain": "fresnilloplc.com",
+     "hq": "MX",
      "aliases": [
       "Fresnillo"
      ],
-     "domain": "fresnilloplc.com",
-     "hq": "MX",
      "checked": "2026-11-11"
     },
     {
@@ -7136,11 +7136,11 @@
     {
      "name": "GSK plc",
      "wiki": "GSK_plc",
+     "domain": "gsk.com",
+     "hq": "GB",
      "aliases": [
       "GSK"
      ],
-     "domain": "gsk.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7153,11 +7153,11 @@
     {
      "name": "Halma plc",
      "wiki": "Halma_plc",
+     "domain": "halma.com",
+     "hq": "GB",
      "aliases": [
       "Halma"
      ],
-     "domain": "halma.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7190,11 +7190,11 @@
     {
      "name": "IG Group",
      "wiki": "IG_Group",
+     "domain": "iggroup.com",
+     "hq": "GB",
      "aliases": [
       "IG"
      ],
-     "domain": "iggroup.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7235,11 +7235,11 @@
     {
      "name": "International Airlines Group",
      "wiki": "International_Airlines_Group",
+     "domain": "iairgroup.com",
+     "hq": "GB",
      "aliases": [
       "International Airlines"
      ],
-     "domain": "iairgroup.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7273,21 +7273,21 @@
     {
      "name": "Lion Finance Group",
      "wiki": "Lion_Finance_Group",
+     "domain": "lionfinancegroup.uk",
+     "hq": "GE",
      "aliases": [
       "Lion Finance"
      ],
-     "domain": "lionfinancegroup.uk",
-     "hq": "GE",
      "checked": "2026-11-11"
     },
     {
      "name": "Kingfisher plc",
      "wiki": "Kingfisher_plc",
+     "domain": "kingfisher.com",
+     "hq": "GB",
      "aliases": [
       "Kingfisher"
      ],
-     "domain": "kingfisher.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7310,11 +7310,11 @@
     {
      "name": "Lloyds Banking Group",
      "wiki": "Lloyds_Banking_Group",
+     "domain": "lloydsbankinggroup.com",
+     "hq": "GB",
      "aliases": [
       "Lloyds Banking"
      ],
-     "domain": "lloydsbankinggroup.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7327,11 +7327,11 @@
     {
      "name": "London Stock Exchange Group",
      "wiki": "London_Stock_Exchange_Group",
+     "domain": "lseg.com",
+     "hq": "GB",
      "aliases": [
       "London Stock Exchange"
      ],
-     "domain": "lseg.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7365,70 +7365,70 @@
     {
      "name": "National Grid plc",
      "wiki": "National_Grid_plc",
+     "domain": "nationalgrid.com",
+     "hq": "GB",
      "aliases": [
       "National Grid"
      ],
-     "domain": "nationalgrid.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
      "name": "NatWest Group",
      "wiki": "NatWest_Group",
+     "domain": "natwestgroup.com",
+     "hq": "GB",
      "aliases": [
       "NatWest"
      ],
-     "domain": "natwestgroup.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
      "name": "Next plc",
      "wiki": "Next_plc",
+     "domain": "next.co.uk",
+     "hq": "GB",
      "aliases": [
       "Next"
      ],
-     "domain": "next.co.uk",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
      "name": "Pearson plc",
      "wiki": "Pearson_plc",
+     "domain": "plc.pearson.com",
+     "hq": "GB",
      "aliases": [
       "Pearson"
      ],
-     "domain": "plc.pearson.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
      "name": "Pershing Square Holdings",
      "wiki": "Pershing_Square_Holdings",
+     "domain": "pershingsquareholdings.com",
      "aliases": [
       "Pershing Square"
      ],
-     "domain": "pershingsquareholdings.com",
      "checked": "2026-11-11"
     },
     {
      "name": "Polar Capital Technology Trust",
      "wiki": "Polar_Capital_Technology_Trust",
+     "domain": "polarcapitaltechnologytrust.co.uk",
+     "hq": "GB",
      "aliases": [
       "Polar Capital Technology"
      ],
-     "domain": "polarcapitaltechnologytrust.co.uk",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
      "name": "Prudential plc",
      "wiki": "Prudential_plc",
+     "domain": "prudentialplc.com",
+     "hq": "HK",
      "aliases": [
       "Prudential"
      ],
-     "domain": "prudentialplc.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
@@ -7465,21 +7465,21 @@
     {
      "name": "Rolls-Royce Holdings",
      "wiki": "Rolls-Royce_Holdings",
+     "domain": "rolls-royce.com",
+     "hq": "GB",
      "aliases": [
       "Rolls-Royce"
      ],
-     "domain": "rolls-royce.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
      "name": "Sage Group",
      "wiki": "Sage_Group",
+     "domain": "sage.com",
+     "hq": "GB",
      "aliases": [
       "Sage"
      ],
-     "domain": "sage.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7495,11 +7495,11 @@
     {
      "name": "Scottish Mortgage Investment Trust",
      "wiki": "Scottish_Mortgage_Investment_Trust",
+     "domain": "scottishmortgageit.com",
+     "hq": "GB",
      "aliases": [
       "Scottish Mortgage Investment"
      ],
-     "domain": "scottishmortgageit.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7519,21 +7519,21 @@
     {
      "name": "Shell plc",
      "wiki": "Shell_plc",
+     "domain": "shell.com",
+     "hq": "GB",
      "aliases": [
       "Shell"
      ],
-     "domain": "shell.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
      "name": "Smiths Group",
      "wiki": "Smiths_Group",
+     "domain": "smiths.com",
+     "hq": "GB",
      "aliases": [
       "Smiths"
      ],
-     "domain": "smiths.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7546,21 +7546,21 @@
     {
      "name": "Spirax Group",
      "wiki": "Spirax_Group",
+     "domain": "spiraxgroup.com",
+     "hq": "GB",
      "aliases": [
       "Spirax"
      ],
-     "domain": "spiraxgroup.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
      "name": "SSE plc",
      "wiki": "SSE_plc",
+     "domain": "sse.com",
+     "hq": "GB",
      "aliases": [
       "SSE"
      ],
-     "domain": "sse.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7594,11 +7594,11 @@
     {
      "name": "Tritax Big Box REIT",
      "wiki": "Tritax_Big_Box_REIT",
+     "domain": "tritaxbigbox.co.uk",
+     "hq": "GB",
      "aliases": [
       "Tritax Big Box"
      ],
-     "domain": "tritaxbigbox.co.uk",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7618,11 +7618,11 @@
     {
      "name": "Vodafone Group",
      "wiki": "Vodafone",
+     "domain": "vodafone.com",
+     "hq": "GB",
      "aliases": [
       "Vodafone"
      ],
-     "domain": "vodafone.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -7653,7 +7653,7 @@
    "hq": "FR",
    "gdp_rank": 7,
    "source": "https://en.wikipedia.org/wiki/CAC_40",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Accor",
@@ -7956,7 +7956,7 @@
    "hq": "IT",
    "gdp_rank": 8,
    "source": "https://en.wikipedia.org/wiki/FTSE_MIB",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "A2A",
@@ -7985,6 +7985,13 @@
      "domain": "azimut-group.com",
      "hq": "IT",
      "checked": "2026-11-11"
+    },
+    {
+     "name": "Banca Generali",
+     "wiki": "Banca_Generali",
+     "domain": "bancagenerali.com",
+     "hq": "IT",
+     "checked": "2026-12-02"
     },
     {
      "name": "Banca Mediolanum",
@@ -8102,13 +8109,6 @@
      "checked": "2026-11-11"
     },
     {
-     "name": "Iveco",
-     "wiki": "Iveco",
-     "domain": "iveco.com",
-     "hq": "IT",
-     "checked": "2026-11-11"
-    },
-    {
      "name": "Leonardo",
      "wiki": "Leonardo_(company)",
      "domain": "leonardo.com",
@@ -8142,6 +8142,16 @@
      "checked": "2026-11-11"
     },
     {
+     "name": "Pirelli & C.",
+     "wiki": "Pirelli",
+     "aliases": [
+      "Pirelli & C"
+     ],
+     "domain": "pirelli.com",
+     "hq": "IT",
+     "checked": "2026-12-02"
+    },
+    {
      "name": "Poste italiane",
      "wiki": "Poste_italiane",
      "domain": "posteitaliane.it",
@@ -8154,9 +8164,6 @@
      "domain": "prysmian.com",
      "hq": "IT",
      "checked": "2026-11-11"
-    },
-    {
-     "name": "Recordati"
     },
     {
      "name": "Saipem",
@@ -8237,26 +8244,26 @@
    "hq": "CA",
    "gdp_rank": 9,
    "source": "https://en.wikipedia.org/wiki/S%26P/TSX_60",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Agnico Eagle Mines Limited",
      "wiki": "Agnico_Eagle",
+     "domain": "agnicoeagle.com",
+     "hq": "CA",
      "aliases": [
       "Agnico Eagle Mines"
      ],
-     "domain": "agnicoeagle.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Alimentation Couche-Tard Inc.",
      "wiki": "Alimentation_Couche-Tard",
+     "domain": "couche-tard.com",
+     "hq": "CA",
      "aliases": [
       "Alimentation Couche-Tard"
      ],
-     "domain": "couche-tard.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
@@ -8282,71 +8289,71 @@
     {
      "name": "Barrick Mining Corporation",
      "wiki": "Barrick_Mining_Corporation",
+     "domain": "barrick.com",
+     "hq": "CA",
      "aliases": [
       "Barrick Mining"
      ],
-     "domain": "barrick.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "BCE Inc.",
      "wiki": "BCE_Inc.",
+     "domain": "bce.ca",
+     "hq": "CA",
      "aliases": [
       "BCE"
      ],
-     "domain": "bce.ca",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Brookfield Asset Management Ltd.",
      "wiki": "Brookfield_Asset_Management",
+     "domain": "bam.brookfield.com",
+     "hq": "US",
      "aliases": [
       "Brookfield Asset Management"
      ],
-     "domain": "bam.brookfield.com",
-     "hq": "US",
      "checked": "2026-11-11"
     },
     {
      "name": "Brookfield Corporation",
      "wiki": "Brookfield_Corporation",
+     "domain": "brookfield.com",
+     "hq": "CA",
      "aliases": [
       "Brookfield"
      ],
-     "domain": "brookfield.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Brookfield Infrastructure Partners L.P.",
      "wiki": "Brookfield_Infrastructure_Partners",
+     "domain": "bip.brookfield.com",
+     "hq": "CA",
      "aliases": [
       "Brookfield Infrastructure Partners"
      ],
-     "domain": "bip.brookfield.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "CAE Inc.",
      "wiki": "CAE_Inc.",
+     "domain": "cae.com",
+     "hq": "CA",
      "aliases": [
       "CAE"
      ],
-     "domain": "cae.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Cameco Corporation",
      "wiki": "Cameco",
+     "domain": "cameco.com",
+     "hq": "CA",
      "aliases": [
       "Cameco"
      ],
-     "domain": "cameco.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
@@ -8359,271 +8366,271 @@
     {
      "name": "Canadian National Railway Company",
      "wiki": "Canadian_National_Railway",
+     "domain": "cn.ca",
+     "hq": "CA",
      "aliases": [
       "Canadian National Railway"
      ],
-     "domain": "cn.ca",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Canadian Natural Resources Limited",
      "wiki": "Canadian_Natural_Resources",
+     "domain": "cnrl.com",
+     "hq": "CA",
      "aliases": [
       "Canadian Natural Resources"
      ],
-     "domain": "cnrl.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Canadian Pacific Kansas City Limited",
      "wiki": "Canadian_Pacific_Kansas_City",
+     "hq": "CA",
      "aliases": [
       "CPKC",
       "Canadian Pacific Kansas City"
      ],
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Canadian Tire Corporation Limited",
      "wiki": "Canadian_Tire",
+     "domain": "canadiantire.ca",
+     "hq": "CA",
      "aliases": [
       "Canadian Tire"
      ],
-     "domain": "canadiantire.ca",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "CCL Industries Inc.",
      "wiki": "CCL_Industries",
+     "domain": "cclind.com",
+     "hq": "US",
      "aliases": [
       "CCL Industries"
      ],
-     "domain": "cclind.com",
-     "hq": "US",
      "checked": "2026-11-11"
     },
     {
      "name": "Celestica Inc.",
      "wiki": "Celestica_Inc.",
+     "domain": "celestica.com",
+     "hq": "CA",
      "aliases": [
       "Celestica"
      ],
-     "domain": "celestica.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Cenovus Energy Inc.",
      "wiki": "Cenovus_Energy",
+     "domain": "cenovus.com",
+     "hq": "CA",
      "aliases": [
       "Cenovus Energy"
      ],
-     "domain": "cenovus.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "CGI Inc.",
      "wiki": "CGI_Inc.",
+     "domain": "cgi.com",
+     "hq": "CA",
      "aliases": [
       "CGI"
      ],
-     "domain": "cgi.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Constellation Software Inc.",
      "wiki": "Constellation_Software",
+     "domain": "csisoftware.com",
+     "hq": "CA",
      "aliases": [
       "Constellation Software"
      ],
-     "domain": "csisoftware.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Dollarama Inc.",
      "wiki": "Dollarama",
+     "domain": "dollarama.com",
+     "hq": "CA",
      "aliases": [
       "Dollarama"
      ],
-     "domain": "dollarama.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Emera Incorporated",
      "wiki": "Emera",
+     "domain": "emera.com",
+     "hq": "CA",
      "aliases": [
       "Emera"
      ],
-     "domain": "emera.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Enbridge Inc.",
      "wiki": "Enbridge",
+     "domain": "enbridge.com",
+     "hq": "CA",
      "aliases": [
       "Enbridge"
      ],
-     "domain": "enbridge.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Fairfax Financial Holdings Limited",
      "wiki": "Fairfax_Financial_Holdings_Limited",
+     "domain": "fairfax.ca",
+     "hq": "CA",
      "aliases": [
       "Fairfax Financial"
      ],
-     "domain": "fairfax.ca",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "First Quantum Minerals Ltd.",
      "wiki": "First_Quantum_Minerals",
+     "domain": "first-quantum.com",
+     "hq": "CA",
      "aliases": [
       "First Quantum Minerals"
      ],
-     "domain": "first-quantum.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "FirstService Corporation",
      "wiki": "FirstService",
+     "domain": "firstservice.com",
+     "hq": "CA",
      "aliases": [
       "FirstService"
      ],
-     "domain": "firstservice.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Fortis Inc.",
      "wiki": "Fortis_Inc.",
+     "domain": "fortisinc.com",
+     "hq": "CA",
      "aliases": [
       "Fortis"
      ],
-     "domain": "fortisinc.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Franco-Nevada Corporation",
      "wiki": "Franco-Nevada",
+     "domain": "franco-nevada.com",
+     "hq": "CA",
      "aliases": [
       "Franco-Nevada"
      ],
-     "domain": "franco-nevada.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "George Weston Limited",
      "wiki": "George_Weston_Limited",
+     "domain": "weston.ca",
+     "hq": "CA",
      "aliases": [
       "George Weston"
      ],
-     "domain": "weston.ca",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Gildan Activewear Inc.",
      "wiki": "Gildan",
+     "domain": "gildan.com",
+     "hq": "CA",
      "aliases": [
       "Gildan Activewear"
      ],
-     "domain": "gildan.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Hydro One Limited",
      "wiki": "Hydro_One",
+     "domain": "hydroone.com",
+     "hq": "CA",
      "aliases": [
       "Hydro One"
      ],
-     "domain": "hydroone.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Imperial Oil Limited",
      "wiki": "Imperial_Oil",
+     "domain": "imperialoil.ca",
+     "hq": "CA",
      "aliases": [
       "Imperial Oil"
      ],
-     "domain": "imperialoil.ca",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Intact Financial Corporation",
      "wiki": "Intact_Financial",
+     "domain": "intactfc.com",
+     "hq": "CA",
      "aliases": [
       "Intact Financial"
      ],
-     "domain": "intactfc.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Kinross Gold Corporation",
      "wiki": "Kinross_Gold",
+     "domain": "kinross.com",
+     "hq": "CA",
      "aliases": [
       "Kinross Gold"
      ],
-     "domain": "kinross.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Loblaw Companies Limited",
      "wiki": "Loblaw_Companies",
+     "domain": "loblaw.ca",
+     "hq": "CA",
      "aliases": [
       "Loblaw Companies"
      ],
-     "domain": "loblaw.ca",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Magna International Inc.",
      "wiki": "Magna_International",
+     "domain": "magna.com",
+     "hq": "CA",
      "aliases": [
       "Magna"
      ],
-     "domain": "magna.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Manulife Financial Corporation",
      "wiki": "Manulife",
+     "domain": "manulife.com",
+     "hq": "CA",
      "aliases": [
       "Manulife Financial"
      ],
-     "domain": "manulife.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Metro Inc.",
      "wiki": "Metro_Inc.",
+     "domain": "metro.ca",
+     "hq": "CA",
      "aliases": [
       "Metro"
      ],
-     "domain": "metro.ca",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
@@ -8636,31 +8643,31 @@
     {
      "name": "Nutrien Ltd.",
      "wiki": "Nutrien",
+     "domain": "nutrien.com",
+     "hq": "CA",
      "aliases": [
       "Nutrien"
      ],
-     "domain": "nutrien.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Open Text Corporation",
      "wiki": "OpenText",
+     "domain": "opentext.com",
+     "hq": "CA",
      "aliases": [
       "Open Text"
      ],
-     "domain": "opentext.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Pembina Pipeline Corporation",
      "wiki": "Pembina_Pipeline",
+     "domain": "pembina.com",
+     "hq": "CA",
      "aliases": [
       "Pembina Pipeline"
      ],
-     "domain": "pembina.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
@@ -8673,21 +8680,21 @@
     {
      "name": "Restaurant Brands International Inc.",
      "wiki": "Restaurant_Brands_International",
+     "domain": "rbi.com",
+     "hq": "CA",
      "aliases": [
       "Restaurant Brands"
      ],
-     "domain": "rbi.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Rogers Communications Inc.",
      "wiki": "Rogers_Communications",
+     "domain": "rogers.com",
+     "hq": "CA",
      "aliases": [
       "Rogers Communications"
      ],
-     "domain": "rogers.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
@@ -8700,81 +8707,81 @@
     {
      "name": "Saputo Inc.",
      "wiki": "Saputo_Inc.",
+     "domain": "saputo.com",
+     "hq": "CA",
      "aliases": [
       "Saputo"
      ],
-     "domain": "saputo.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Shopify Inc.",
      "wiki": "Shopify",
+     "domain": "shopify.com",
+     "hq": "CA",
      "aliases": [
       "Shopify"
      ],
-     "domain": "shopify.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Sun Life Financial Inc.",
      "wiki": "Sun_Life_Financial",
+     "domain": "sunlife.com",
+     "hq": "CA",
      "aliases": [
       "Sun Life Financial"
      ],
-     "domain": "sunlife.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Suncor Energy Inc.",
      "wiki": "Suncor_Energy",
+     "domain": "suncor.com",
+     "hq": "CA",
      "aliases": [
       "Suncor Energy"
      ],
-     "domain": "suncor.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "TC Energy Corporation",
      "wiki": "TC_Energy",
+     "domain": "tcenergy.com",
+     "hq": "CA",
      "aliases": [
       "TC Energy"
      ],
-     "domain": "tcenergy.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Teck Resources Limited",
      "wiki": "Teck_Resources",
+     "domain": "teck.com",
+     "hq": "CA",
      "aliases": [
       "Teck Resources"
      ],
-     "domain": "teck.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Telus Corporation",
      "wiki": "Telus_Corporation",
+     "domain": "telus.com",
+     "hq": "CA",
      "aliases": [
       "Telus"
      ],
-     "domain": "telus.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Thomson Reuters Corporation",
      "wiki": "Thomson_Reuters",
+     "domain": "thomsonreuters.com",
+     "hq": "CA",
      "aliases": [
       "Thomson Reuters"
      ],
-     "domain": "thomsonreuters.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
@@ -8790,41 +8797,41 @@
     {
      "name": "Tourmaline Oil Corp.",
      "wiki": "Tourmaline_Oil",
+     "domain": "tourmalineoil.com",
+     "hq": "CA",
      "aliases": [
       "Tourmaline Oil"
      ],
-     "domain": "tourmalineoil.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Waste Connections Inc.",
      "wiki": "Waste_Connections",
+     "domain": "wasteconnections.com",
+     "hq": "US",
      "aliases": [
       "Waste Connections"
      ],
-     "domain": "wasteconnections.com",
-     "hq": "US",
      "checked": "2026-11-11"
     },
     {
      "name": "Wheaton Precious Metals Corp.",
      "wiki": "Wheaton_Precious_Metals",
+     "domain": "wheatonpm.com",
+     "hq": "CA",
      "aliases": [
       "Wheaton Precious Metals"
      ],
-     "domain": "wheatonpm.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "WSP Global Inc.",
      "wiki": "WSP_Global",
+     "domain": "wsp.com",
+     "hq": "CA",
      "aliases": [
       "WSP Global"
      ],
-     "domain": "wsp.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     }
    ]
@@ -8834,7 +8841,7 @@
    "hq": "ES",
    "gdp_rank": 12,
    "source": "https://en.wikipedia.org/wiki/IBEX_35",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "ACS",
@@ -8853,11 +8860,11 @@
     {
      "name": "Amadeus IT Group",
      "wiki": "Amadeus_IT_Group",
+     "domain": "amadeus.com",
+     "hq": "ES",
      "aliases": [
       "Amadeus IT"
      ],
-     "domain": "amadeus.com",
-     "hq": "ES",
      "checked": "2026-11-11"
     },
     {
@@ -8957,11 +8964,11 @@
     {
      "name": "International Airlines Group",
      "wiki": "International_Airlines_Group",
+     "domain": "iairgroup.com",
+     "hq": "GB",
      "aliases": [
       "International Airlines"
      ],
-     "domain": "iairgroup.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -9099,7 +9106,7 @@
    "hq": "KR",
    "gdp_rank": 14,
    "source": "https://en.wikipedia.org/wiki/KOSPI_200",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Amorepacific",
@@ -10135,11 +10142,11 @@
     {
      "name": "Seah Steel Holdings",
      "wiki": "Seah_Steel_Holdings",
+     "domain": "seahsteel.co.kr",
+     "hq": "KR",
      "aliases": [
       "Seah Steel"
      ],
-     "domain": "seahsteel.co.kr",
-     "hq": "KR",
      "checked": "2026-11-11"
     },
     {
@@ -10279,7 +10286,7 @@
    "hq": "AU",
    "gdp_rank": 15,
    "source": "https://en.wikipedia.org/wiki/S%26P/ASX_200",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Life360",
@@ -10298,11 +10305,11 @@
     {
      "name": "a2 Milk Company",
      "wiki": "A2_Milk_Company",
+     "domain": "thea2milkcompany.com",
+     "hq": "NZ",
      "aliases": [
       "a2 Milk"
      ],
-     "domain": "thea2milkcompany.com",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
@@ -10328,11 +10335,11 @@
     {
      "name": "Auckland International Airport Limited",
      "wiki": "Auckland_International_Airport_Limited",
+     "domain": "aucklandairport.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Auckland International Airport"
      ],
-     "domain": "aucklandairport.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
@@ -10389,21 +10396,21 @@
     {
      "name": "Australia & New Zealand Banking Group",
      "wiki": "Australia_&_New_Zealand_Banking_Group",
+     "domain": "anz.com.au",
+     "hq": "AU",
      "aliases": [
       "Australia & New Zealand Banking"
      ],
-     "domain": "anz.com.au",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
      "name": "APA Group",
      "wiki": "APA_Group_(Australia)",
+     "domain": "apa.com.au",
+     "hq": "AU",
      "aliases": [
       "APA"
      ],
-     "domain": "apa.com.au",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -10416,11 +10423,11 @@
     {
      "name": "ARB Corporation",
      "wiki": "ARB_Corporation",
+     "domain": "arb.com.au",
+     "hq": "AU",
      "aliases": [
       "ARB"
      ],
-     "domain": "arb.com.au",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -10465,10 +10472,10 @@
     {
      "name": "BSP Financial Group",
      "wiki": "Bank_South_Pacific",
+     "domain": "bsp.com.pg",
      "aliases": [
       "BSP Financial"
      ],
-     "domain": "bsp.com.pg",
      "checked": "2026-11-11"
     },
     {
@@ -10508,11 +10515,11 @@
     {
      "name": "Breville Group",
      "wiki": "Breville_Group",
+     "domain": "brevillegroup.com",
+     "hq": "AU",
      "aliases": [
       "Breville"
      ],
-     "domain": "brevillegroup.com",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -10538,11 +10545,11 @@
     {
      "name": "CAR Group",
      "wiki": "CAR_Group",
+     "domain": "cargroup.com",
+     "hq": "AU",
      "aliases": [
       "CAR"
      ],
-     "domain": "cargroup.com",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -10611,10 +10618,10 @@
     {
      "name": "Coles Group",
      "wiki": "Coles_Group",
+     "hq": "AU",
      "aliases": [
       "Coles"
      ],
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -10670,11 +10677,11 @@
     {
      "name": "Downer Group",
      "wiki": "Downer_Group",
+     "domain": "downergroup.com",
+     "hq": "AU",
      "aliases": [
       "Downer"
      ],
-     "domain": "downergroup.com",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -10700,21 +10707,21 @@
     {
      "name": "EBOS Group",
      "wiki": "EBOS_Group",
+     "domain": "ebosgroup.com",
+     "hq": "NZ",
      "aliases": [
       "EBOS"
      ],
-     "domain": "ebosgroup.com",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Endeavour Group",
      "wiki": "Endeavour_Group",
+     "domain": "endeavourgroup.com.au",
+     "hq": "AU",
      "aliases": [
       "Endeavour"
      ],
-     "domain": "endeavourgroup.com.au",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -10746,11 +10753,11 @@
     {
      "name": "Flight Centre Travel Group",
      "wiki": "Flight_Centre",
+     "domain": "fctgl.com",
+     "hq": "AU",
      "aliases": [
       "Flight Centre Travel"
      ],
-     "domain": "fctgl.com",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -10788,11 +10795,11 @@
     {
      "name": "Goodman Group",
      "wiki": "Goodman_Group",
+     "domain": "goodman.com",
+     "hq": "AU",
      "aliases": [
       "Goodman"
      ],
-     "domain": "goodman.com",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -10805,11 +10812,11 @@
     {
      "name": "GPT Group",
      "wiki": "GPT_Group",
+     "domain": "gpt.com.au",
+     "hq": "AU",
      "aliases": [
       "GPT"
      ],
-     "domain": "gpt.com.au",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -10822,12 +10829,12 @@
     {
      "name": "HomeCo Daily Needs REIT",
      "wiki": "HomeCo_Daily_Needs_REIT",
+     "domain": "hmccapital.com.au",
+     "hq": "AU",
      "aliases": [
       "HomeCo Daily Needs",
       "HomeCo."
      ],
-     "domain": "hmccapital.com.au",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -10843,11 +10850,11 @@
     {
      "name": "Insurance Australia Group",
      "wiki": "Insurance_Australia_Group",
+     "domain": "iag.com.au",
+     "hq": "AU",
      "aliases": [
       "Insurance Australia"
      ],
-     "domain": "iag.com.au",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -10951,11 +10958,11 @@
     {
      "name": "Magellan Financial Group",
      "wiki": "Magellan_Financial_Group",
+     "domain": "magellangroup.com.au",
+     "hq": "AU",
      "aliases": [
       "Magellan Financial"
      ],
-     "domain": "magellangroup.com.au",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -10991,11 +10998,11 @@
     {
      "name": "Macquarie Group",
      "wiki": "Macquarie_Group",
+     "domain": "macquarie.com",
+     "hq": "AU",
      "aliases": [
       "Macquarie"
      ],
-     "domain": "macquarie.com",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -11066,11 +11073,11 @@
     {
      "name": "NRW Holdings",
      "wiki": "NRW_Holdings",
+     "domain": "nrw.com.au",
+     "hq": "AU",
      "aliases": [
       "NRW"
      ],
-     "domain": "nrw.com.au",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -11082,12 +11089,12 @@
     {
      "name": "News Corp Class B",
      "wiki": "News_Corp",
+     "domain": "newscorp.com",
+     "hq": "US",
      "aliases": [
       "News",
       "News Corp"
      ],
-     "domain": "newscorp.com",
-     "hq": "US",
      "checked": "2026-11-11"
     },
     {
@@ -11133,11 +11140,11 @@
     {
      "name": "PLS Group",
      "wiki": "PLS_(company)",
+     "domain": "pls.com",
+     "hq": "AU",
      "aliases": [
       "PLS"
      ],
-     "domain": "pls.com",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -11194,11 +11201,11 @@
     {
      "name": "Qube Holdings",
      "wiki": "Qube_Holdings",
+     "domain": "qube.com.au",
+     "hq": "AU",
      "aliases": [
       "Qube"
      ],
-     "domain": "qube.com.au",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -11207,11 +11214,11 @@
     {
      "name": "REA Group",
      "wiki": "REA_Group",
+     "domain": "rea-group.com",
+     "hq": "AU",
      "aliases": [
       "REA"
      ],
-     "domain": "rea-group.com",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -11224,11 +11231,11 @@
     {
      "name": "Reece Group",
      "wiki": "Reece_Group",
+     "domain": "reecegroup.com.au",
+     "hq": "AU",
      "aliases": [
       "Reece"
      ],
-     "domain": "reecegroup.com.au",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -11270,11 +11277,11 @@
     {
      "name": "Reliance Worldwide Corporation",
      "wiki": "Reliance_Worldwide_Corporation",
+     "domain": "rwc.com",
+     "hq": "US",
      "aliases": [
       "Reliance Worldwide"
      ],
-     "domain": "rwc.com",
-     "hq": "US",
      "checked": "2026-11-11"
     },
     {
@@ -11294,11 +11301,11 @@
     {
      "name": "Scentre Group",
      "wiki": "Scentre_Group",
+     "domain": "scentregroup.com",
+     "hq": "AU",
      "aliases": [
       "Scentre"
      ],
-     "domain": "scentregroup.com",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -11354,11 +11361,11 @@
     {
      "name": "Summerset Group Holdings",
      "wiki": "Summerset_Holdings",
+     "domain": "summerset.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Summerset"
      ],
-     "domain": "summerset.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
@@ -11388,11 +11395,11 @@
     {
      "name": "Super Retail Group",
      "wiki": "Super_Retail_Group",
+     "domain": "superretailgroup.com.au",
+     "hq": "AU",
      "aliases": [
       "Super Retail"
      ],
-     "domain": "superretailgroup.com.au",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -11419,12 +11426,12 @@
     {
      "name": "The Lottery Corporation",
      "wiki": "The_Lottery_Corporation",
+     "domain": "thelotterycorporation.com",
+     "hq": "AU",
      "aliases": [
       "Lottery",
       "The Lottery Corporation"
      ],
-     "domain": "thelotterycorporation.com",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -11492,11 +11499,11 @@
     {
      "name": "Ventia Services Group",
      "wiki": "Ventia",
+     "domain": "ventia.com",
+     "hq": "AU",
      "aliases": [
       "Ventia Services"
      ],
-     "domain": "ventia.com",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -11515,11 +11522,11 @@
     {
      "name": "Woodside Energy Group",
      "wiki": "Woodside_Energy",
+     "domain": "woodside.com",
+     "hq": "AU",
      "aliases": [
       "Woodside Energy"
      ],
-     "domain": "woodside.com",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -11555,11 +11562,11 @@
     {
      "name": "Woolworths Group",
      "wiki": "Woolworths_Group",
+     "domain": "woolworthsgroup.com.au",
+     "hq": "AU",
      "aliases": [
       "Woolworths"
      ],
-     "domain": "woolworthsgroup.com.au",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -11578,11 +11585,11 @@
     {
      "name": "Block, Inc.",
      "wiki": "Block,_Inc.",
+     "domain": "block.xyz",
+     "hq": "US",
      "aliases": [
       "Block"
      ],
-     "domain": "block.xyz",
-     "hq": "US",
      "checked": "2026-11-11"
     },
     {
@@ -11612,7 +11619,7 @@
    "hq": "ID",
    "gdp_rank": 16,
    "source": "https://en.wikipedia.org/wiki/LQ45",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Adaro Andalan Indonesia Tbk.",
@@ -11629,11 +11636,11 @@
     {
      "name": "Alamtri Resources Indonesia Tbk.",
      "wiki": "AlamTri_Resources",
+     "domain": "alamtri.com",
+     "hq": "ID",
      "aliases": [
       "Alamtri Resources Indonesia"
      ],
-     "domain": "alamtri.com",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
@@ -11651,85 +11658,85 @@
     {
      "name": "Sumber Alfaria Trijaya Tbk.",
      "wiki": "Alfamart",
+     "domain": "alfamart.co.id",
+     "hq": "ID",
      "aliases": [
       "Alfamart",
       "Sumber Alfaria Trijaya"
      ],
-     "domain": "alfamart.co.id",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
      "name": "Aneka Tambang Tbk.",
      "wiki": "Antam",
+     "domain": "antam.com",
+     "hq": "ID",
      "aliases": [
       "Aneka Tambang"
      ],
-     "domain": "antam.com",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
      "name": "Astra International Tbk.",
      "wiki": "Astra_International",
+     "domain": "astra.co.id",
+     "hq": "ID",
      "aliases": [
       "Astra"
      ],
-     "domain": "astra.co.id",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
      "name": "Bank Central Asia Tbk.",
      "wiki": "Bank_Central_Asia",
+     "domain": "bca.co.id",
+     "hq": "ID",
      "aliases": [
       "Bank Central Asia"
      ],
-     "domain": "bca.co.id",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
      "name": "Bank Negara Indonesia (Persero) Tbk.",
      "wiki": "Bank_Negara_Indonesia",
+     "domain": "bni.co.id",
+     "hq": "ID",
      "aliases": [
       "Bank Negara Indonesia (Persero)"
      ],
-     "domain": "bni.co.id",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
      "name": "Bank Rakyat Indonesia (Persero) Tbk.",
      "wiki": "Bank_Rakyat_Indonesia",
+     "domain": "bri.co.id",
+     "hq": "ID",
      "aliases": [
       "Bank Rakyat Indonesia (Persero)"
      ],
-     "domain": "bri.co.id",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
      "name": "Bank Tabungan Negara (Persero) Tbk.",
      "wiki": "Bank_Tabungan_Negara",
+     "domain": "btn.co.id",
+     "hq": "ID",
      "aliases": [
       "BTN (2024–present)",
       "Bank BTN (1998–2024)",
       "Bank Tabungan Negara (Persero)",
       "List"
      ],
-     "domain": "btn.co.id",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
      "name": "Bank Mandiri (Persero) Tbk.",
      "wiki": "Bank_Mandiri",
+     "domain": "bankmandiri.co.id",
+     "hq": "ID",
      "aliases": [
       "Bank Mandiri (Persero)"
      ],
-     "domain": "bankmandiri.co.id",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
@@ -11741,21 +11748,21 @@
     {
      "name": "Bumi Resources Tbk.",
      "wiki": "Bumi_Resources",
+     "domain": "bumiresources.com",
+     "hq": "ID",
      "aliases": [
       "Bumi Resources"
      ],
-     "domain": "bumiresources.com",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
      "name": "Charoen Pokphand Indonesia Tbk.",
      "wiki": "Charoen_Pokphand_Foods",
+     "domain": "cpfworldwide.com",
+     "hq": "TH",
      "aliases": [
       "Charoen Pokphand Indonesia"
      ],
-     "domain": "cpfworldwide.com",
-     "hq": "TH",
      "checked": "2026-11-11"
     },
     {
@@ -11773,12 +11780,12 @@
     {
      "name": "Elang Mahkota Teknologi Tbk.",
      "wiki": "Emtek",
+     "domain": "emtek.co.id",
+     "hq": "ID",
      "aliases": [
       "Elang Mahkota Teknologi",
       "Emtek"
      ],
-     "domain": "emtek.co.id",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
@@ -11790,23 +11797,23 @@
     {
      "name": "XLSMART Telecom Sejahtera Tbk.",
      "wiki": "XLSmart",
+     "domain": "xlsmart.co.id",
+     "hq": "ID",
      "aliases": [
       "XLSMART",
       "XLSMART Telecom Sejahtera"
      ],
-     "domain": "xlsmart.co.id",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
      "name": "GoTo Gojek Tokopedia Tbk.",
      "wiki": "GoTo_(Indonesian_company)",
+     "domain": "gotocompany.com",
+     "hq": "ID",
      "aliases": [
       "GoTo",
       "GoTo Gojek Tokopedia"
      ],
-     "domain": "gotocompany.com",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
@@ -11824,21 +11831,21 @@
     {
      "name": "Vale Indonesia Tbk.",
      "wiki": "Vale_Canada",
+     "domain": "vale.com",
+     "hq": "CA",
      "aliases": [
       "Vale Indonesia"
      ],
-     "domain": "vale.com",
-     "hq": "CA",
      "checked": "2026-11-11"
     },
     {
      "name": "Indofood Sukses Makmur Tbk.",
      "wiki": "Indofood",
+     "domain": "indofood.com",
+     "hq": "ID",
      "aliases": [
       "Indofood Sukses Makmur"
      ],
-     "domain": "indofood.com",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
@@ -11856,13 +11863,13 @@
     {
      "name": "Indosat Tbk.",
      "wiki": "Indosat",
+     "domain": "ioh.co.id",
+     "hq": "ID",
      "aliases": [
       "Indosat",
       "list-style:none",
       "margin:0"
      ],
-     "domain": "ioh.co.id",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
@@ -11874,21 +11881,21 @@
     {
      "name": "Japfa Comfeed Indonesia Tbk.",
      "wiki": "Japfa",
+     "domain": "japfa.com",
+     "hq": "SG",
      "aliases": [
       "Japfa Comfeed Indonesia"
      ],
-     "domain": "japfa.com",
-     "hq": "SG",
      "checked": "2026-11-11"
     },
     {
      "name": "Kalbe Farma Tbk.",
      "wiki": "Kalbe_Farma",
+     "domain": "kalbe.co.id",
+     "hq": "ID",
      "aliases": [
       "Kalbe Farma"
      ],
-     "domain": "kalbe.co.id",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
@@ -11912,21 +11919,21 @@
     {
      "name": "Medco Energi Internasional Tbk.",
      "wiki": "MedcoEnergi",
+     "domain": "medcoenergi.com",
+     "hq": "ID",
      "aliases": [
       "Medco Energi Internasional"
      ],
-     "domain": "medcoenergi.com",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
      "name": "Pertamina Gas Negara Tbk.",
      "wiki": "Pertamina_Gas_Negara",
+     "domain": "pgn.co.id",
+     "hq": "ID",
      "aliases": [
       "Pertamina Gas Negara"
      ],
-     "domain": "pgn.co.id",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
@@ -11944,42 +11951,42 @@
     {
      "name": "Surya Citra Media Tbk.",
      "wiki": "Surya_Citra_Media",
+     "domain": "scm.co.id",
+     "hq": "ID",
      "aliases": [
       "Surya Citra Media"
      ],
-     "domain": "scm.co.id",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
      "name": "Telkom Indonesia (Persero) Tbk.",
      "wiki": "Telkom_Indonesia",
+     "domain": "telkom.co.id",
+     "hq": "ID",
      "aliases": [
       "Telkom Indonesia",
       "Telkom Indonesia (Persero)"
      ],
-     "domain": "telkom.co.id",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
      "name": "United Tractors Tbk.",
      "wiki": "United_Tractors",
+     "domain": "unitedtractors.com",
+     "hq": "ID",
      "aliases": [
       "United Tractors"
      ],
-     "domain": "unitedtractors.com",
-     "hq": "ID",
      "checked": "2026-11-11"
     },
     {
      "name": "Unilever Indonesia Tbk.",
      "wiki": "Unilever",
+     "domain": "unilever.com",
+     "hq": "GB",
      "aliases": [
       "Unilever Indonesia"
      ],
-     "domain": "unilever.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -11995,7 +12002,7 @@
    "hq": "NL",
    "gdp_rank": 18,
    "source": "https://en.wikipedia.org/wiki/AEX_index",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "ABN AMRO",
@@ -12042,21 +12049,21 @@
     {
      "name": "ASM International",
      "wiki": "ASM_International",
+     "domain": "asm.com",
+     "hq": "NL",
      "aliases": [
       "ASM"
      ],
-     "domain": "asm.com",
-     "hq": "NL",
      "checked": "2026-11-11"
     },
     {
      "name": "ASML Holding",
      "wiki": "ASML_Holding",
+     "domain": "asml.com",
+     "hq": "NL",
      "aliases": [
       "ASML"
      ],
-     "domain": "asml.com",
-     "hq": "NL",
      "checked": "2026-11-11"
     },
     {
@@ -12079,12 +12086,12 @@
     {
      "name": "DSM Firmenich AG",
      "wiki": "DSM-Firmenich",
+     "domain": "dsm-firmenich.com",
+     "hq": "CH",
      "aliases": [
       "DSM Firmenich",
       "dsm-firmenich"
      ],
-     "domain": "dsm-firmenich.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
@@ -12107,11 +12114,11 @@
     {
      "name": "ING Group",
      "wiki": "ING_Group",
+     "domain": "ing.com",
+     "hq": "NL",
      "aliases": [
       "ING"
      ],
-     "domain": "ing.com",
-     "hq": "NL",
      "checked": "2026-11-11"
     },
     {
@@ -12124,11 +12131,11 @@
     {
      "name": "NN Group",
      "wiki": "NN_Group",
+     "domain": "nn-group.com",
+     "hq": "NL",
      "aliases": [
       "NN"
      ],
-     "domain": "nn-group.com",
-     "hq": "NL",
      "checked": "2026-11-11"
     },
     {
@@ -12162,21 +12169,21 @@
     {
      "name": "Shell plc",
      "wiki": "Shell_plc",
+     "domain": "shell.com",
+     "hq": "GB",
      "aliases": [
       "Shell"
      ],
-     "domain": "shell.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
      "name": "Universal Music Group",
      "wiki": "Universal_Music_Group",
+     "domain": "universalmusic.com",
+     "hq": "US",
      "aliases": [
       "Universal Music"
      ],
-     "domain": "universalmusic.com",
-     "hq": "US",
      "checked": "2026-11-11"
     },
     {
@@ -12200,107 +12207,107 @@
    "hq": "CH",
    "gdp_rank": 19,
    "source": "https://en.wikipedia.org/wiki/Swiss_Market_Index",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Novartis International AG",
      "wiki": "Novartis",
+     "domain": "novartis.com",
+     "hq": "CH",
      "aliases": [
       "Novartis"
      ],
-     "domain": "novartis.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "Roche Holding AG",
      "wiki": "Roche_Holding_AG",
+     "domain": "roche.com",
+     "hq": "CH",
      "aliases": [
       "Roche"
      ],
-     "domain": "roche.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "Nestlé SA",
      "wiki": "Nestlé_SA",
+     "domain": "nestle.com",
+     "hq": "CH",
      "aliases": [
       "Nestlé"
      ],
-     "domain": "nestle.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "ABB Ltd",
      "wiki": "Asea_Brown_Boveri",
+     "domain": "abb",
+     "hq": "CH",
      "aliases": [
       "ABB"
      ],
-     "domain": "abb",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "UBS Group AG",
      "wiki": "UBS",
+     "domain": "ubs.com",
+     "hq": "CH",
      "aliases": [
       "UBS"
      ],
-     "domain": "ubs.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "Compagnie Financière Richemont SA",
      "wiki": "Richemont",
+     "domain": "richemont.com",
+     "hq": "CH",
      "aliases": [
       "Compagnie Financière Richemont"
      ],
-     "domain": "richemont.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "Zurich Insurance Group AG",
      "wiki": "Zurich_Insurance_Group",
+     "domain": "zurich.com",
+     "hq": "CH",
      "aliases": [
       "Zurich Insurance"
      ],
-     "domain": "zurich.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "Holcim Limited",
      "wiki": "Holcim_Group",
+     "domain": "holcim.com",
+     "hq": "CH",
      "aliases": [
       "Holcim"
      ],
-     "domain": "holcim.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "Swiss Reinsurance Company Ltd",
      "wiki": "Swiss_Reinsurance_Company_Ltd",
+     "domain": "swissre.com",
+     "hq": "CH",
      "aliases": [
       "Swiss Re",
       "Swiss Reinsurance"
      ],
-     "domain": "swissre.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "Lonza Group AG",
      "wiki": "Lonza_Group",
+     "domain": "lonza.com",
+     "hq": "CH",
      "aliases": [
       "Lonza"
      ],
-     "domain": "lonza.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
@@ -12313,50 +12320,50 @@
     {
      "name": "Givaudan SA",
      "wiki": "Givaudan",
+     "domain": "givaudan.com",
+     "hq": "CH",
      "aliases": [
       "Givaudan"
      ],
-     "domain": "givaudan.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "Alcon Inc",
      "wiki": "Alcon",
+     "domain": "alcon.com",
+     "hq": "CH",
      "aliases": [
       "Alcon"
      ],
-     "domain": "alcon.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "Sika AG",
      "wiki": "Sika_AG",
+     "domain": "sika.com",
+     "hq": "CH",
      "aliases": [
       "Sika"
      ],
-     "domain": "sika.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "Amrize AG",
      "wiki": "Amrize",
+     "hq": "CH",
      "aliases": [
       "Amrize"
      ],
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "Swiss Life Holding AG",
      "wiki": "Swiss_Life",
+     "domain": "swisslife.com",
+     "hq": "CH",
      "aliases": [
       "Swiss Life"
      ],
-     "domain": "swisslife.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
@@ -12369,31 +12376,31 @@
     {
      "name": "Geberit AG",
      "wiki": "Geberit_AG",
+     "domain": "geberit.com",
+     "hq": "CH",
      "aliases": [
       "Geberit"
      ],
-     "domain": "geberit.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "Partners Group Holding AG",
      "wiki": "Partners_Group",
+     "domain": "partnersgroup.com",
+     "hq": "CH",
      "aliases": [
       "Partners"
      ],
-     "domain": "partnersgroup.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "Logitech International SA",
      "wiki": "Logitech",
+     "domain": "logitech.com",
+     "hq": "US",
      "aliases": [
       "Logitech"
      ],
-     "domain": "logitech.com",
-     "hq": "US",
      "checked": "2026-11-11"
     }
    ]
@@ -12403,7 +12410,7 @@
    "hq": "PL",
    "gdp_rank": 20,
    "source": "https://en.wikipedia.org/wiki/WIG20",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "PKO BP",
@@ -12543,7 +12550,7 @@
    "hq": "BE",
    "gdp_rank": 22,
    "source": "https://en.wikipedia.org/wiki/BEL_20",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "AB InBev",
@@ -12582,10 +12589,10 @@
     {
      "name": "Azelis Group",
      "wiki": "Azelis_Group",
+     "hq": "BE",
      "aliases": [
       "Azelis"
      ],
-     "hq": "BE",
      "checked": "2026-11-11"
     },
     {
@@ -12598,11 +12605,11 @@
     {
      "name": "Elia Group",
      "wiki": "Elia_System_Operator",
+     "domain": "elia.be",
+     "hq": "BE",
      "aliases": [
       "Elia"
      ],
-     "domain": "elia.be",
-     "hq": "BE",
      "checked": "2026-11-11"
     },
     {
@@ -12675,25 +12682,25 @@
    "hq": "SE",
    "gdp_rank": 23,
    "source": "https://en.wikipedia.org/wiki/OMX_Stockholm_30",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "ABB Ltd",
      "wiki": "ABB",
+     "domain": "abb",
+     "hq": "CH",
      "aliases": [
       "ABB"
      ],
-     "domain": "abb",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
      "name": "Addtech B",
      "wiki": "Addtech",
+     "hq": "SE",
      "aliases": [
       "Addtech"
      ],
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
@@ -12706,11 +12713,11 @@
     {
      "name": "Assa Abloy B",
      "wiki": "Assa_Abloy",
+     "domain": "assaabloy.com",
+     "hq": "SE",
      "aliases": [
       "Assa Abloy"
      ],
-     "domain": "assaabloy.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
@@ -12723,11 +12730,11 @@
     {
      "name": "Atlas Copco A",
      "wiki": "Atlas_Copco",
+     "domain": "atlascopcogroup.com",
+     "hq": "SE",
      "aliases": [
       "Atlas Copco"
      ],
-     "domain": "atlascopcogroup.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
@@ -12740,11 +12747,11 @@
     {
      "name": "Epiroc A",
      "wiki": "Epiroc",
+     "domain": "epirocgroup.com",
+     "hq": "SE",
      "aliases": [
       "Epiroc"
      ],
-     "domain": "epirocgroup.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
@@ -12757,20 +12764,20 @@
     {
      "name": "Ericsson B",
      "wiki": "Ericsson",
+     "domain": "ericsson.com",
+     "hq": "SE",
      "aliases": [
       "Ericsson"
      ],
-     "domain": "ericsson.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
      "name": "Essity B",
      "wiki": "Essity",
+     "hq": "SE",
      "aliases": [
       "Essity"
      ],
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
@@ -12783,32 +12790,32 @@
     {
      "name": "Handelsbanken A",
      "wiki": "Handelsbanken",
+     "domain": "handelsbanken.com",
+     "hq": "SE",
      "aliases": [
       "Handelsbanken"
      ],
-     "domain": "handelsbanken.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
      "name": "Hennes & Mauritz B",
      "wiki": "H&M",
+     "domain": "hm.com",
+     "hq": "SE",
      "aliases": [
       "H&amp",
       "Hennes & Mauritz"
      ],
-     "domain": "hm.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
      "name": "Hexagon B",
      "wiki": "Hexagon_AB",
+     "domain": "hexagon.com",
+     "hq": "SE",
      "aliases": [
       "Hexagon"
      ],
-     "domain": "hexagon.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
@@ -12817,11 +12824,11 @@
     {
      "name": "Investor B",
      "wiki": "Investor_AB",
+     "domain": "investorab.com",
+     "hq": "SE",
      "aliases": [
       "Investor"
      ],
-     "domain": "investorab.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
@@ -12841,21 +12848,21 @@
     {
      "name": "Nordea Bank Abp",
      "wiki": "Nordea",
+     "domain": "nordea.com",
+     "hq": "FI",
      "aliases": [
       "Nordea Bank"
      ],
-     "domain": "nordea.com",
-     "hq": "FI",
      "checked": "2026-11-11"
     },
     {
      "name": "Saab B",
      "wiki": "Saab_AB",
+     "domain": "saab.com",
+     "hq": "SE",
      "aliases": [
       "Saab"
      ],
-     "domain": "saab.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
@@ -12868,81 +12875,81 @@
     {
      "name": "SCA B",
      "wiki": "SCA_(company)",
+     "domain": "sca.com",
+     "hq": "SE",
      "aliases": [
       "SCA"
      ],
-     "domain": "sca.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
      "name": "SEB A",
      "wiki": "SEB_Group",
+     "domain": "sebgroup.com",
+     "hq": "SE",
      "aliases": [
       "SEB"
      ],
-     "domain": "sebgroup.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
      "name": "Skanska B",
      "wiki": "Skanska",
+     "domain": "skanska.com",
+     "hq": "SE",
      "aliases": [
       "Skanska"
      ],
-     "domain": "skanska.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
      "name": "SKF B",
      "wiki": "SKF",
+     "domain": "skf.com",
+     "hq": "SE",
      "aliases": [
       "SKF"
      ],
-     "domain": "skf.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
      "name": "Swedbank A",
      "wiki": "Swedbank",
+     "domain": "swedbank.com",
+     "hq": "SE",
      "aliases": [
       "Swedbank"
      ],
-     "domain": "swedbank.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
      "name": "Tele2 B",
      "wiki": "Tele2",
+     "domain": "tele2.com",
+     "hq": "SE",
      "aliases": [
       "Tele2"
      ],
-     "domain": "tele2.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
      "name": "Telia Company",
      "wiki": "Telia_Company",
+     "domain": "teliacompany.com",
+     "hq": "SE",
      "aliases": [
       "Telia"
      ],
-     "domain": "teliacompany.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     },
     {
      "name": "Volvo B",
      "wiki": "Volvo",
+     "domain": "volvogroup.com",
+     "hq": "SE",
      "aliases": [
       "Volvo"
      ],
-     "domain": "volvogroup.com",
-     "hq": "SE",
      "checked": "2026-11-11"
     }
    ]
@@ -12952,16 +12959,16 @@
    "hq": "IE",
    "gdp_rank": 24,
    "source": "https://en.wikipedia.org/wiki/ISEQ_20",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "AIB Group",
      "wiki": "AIB_Group",
+     "domain": "aib.ie",
+     "hq": "IE",
      "aliases": [
       "AIB"
      ],
-     "domain": "aib.ie",
-     "hq": "IE",
      "checked": "2026-11-11"
     },
     {
@@ -12989,11 +12996,11 @@
     {
      "name": "FBD Holdings",
      "wiki": "FBD_Holdings",
+     "domain": "fbdgroup.com",
+     "hq": "IE",
      "aliases": [
       "FBD"
      ],
-     "domain": "fbdgroup.com",
-     "hq": "IE",
      "checked": "2026-11-11"
     },
     {
@@ -13016,31 +13023,31 @@
     {
      "name": "Hammerson plc",
      "wiki": "Hammerson_plc",
+     "domain": "hammerson.com",
+     "hq": "GB",
      "aliases": [
       "Hammerson"
      ],
-     "domain": "hammerson.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
      "name": "Irish Continental Group",
      "wiki": "Irish_Continental_Group",
+     "domain": "icg.ie",
+     "hq": "IE",
      "aliases": [
       "Irish Continental"
      ],
-     "domain": "icg.ie",
-     "hq": "IE",
      "checked": "2026-11-11"
     },
     {
      "name": "Irish Residential Properties REIT",
      "wiki": "Irish_Residential_Properties_REIT",
+     "domain": "iresreit.ie",
+     "hq": "IE",
      "aliases": [
       "Irish Residential Properties"
      ],
-     "domain": "iresreit.ie",
-     "hq": "IE",
      "checked": "2026-11-11"
     },
     {
@@ -13053,20 +13060,20 @@
     {
      "name": "Kerry Group",
      "wiki": "Kerry_Group",
+     "domain": "kerry.com",
      "aliases": [
       "Kerry"
      ],
-     "domain": "kerry.com",
      "checked": "2026-11-11"
     },
     {
      "name": "Kingspan Group",
      "wiki": "Kingspan_Group",
+     "domain": "kingspan.com",
+     "hq": "IE",
      "aliases": [
       "Kingspan"
      ],
-     "domain": "kingspan.com",
-     "hq": "IE",
      "checked": "2026-11-11"
     },
     {
@@ -13098,11 +13105,11 @@
     {
      "name": "Ryanair Holdings",
      "wiki": "Ryanair",
+     "domain": "ryanair.com",
+     "hq": "IE",
      "aliases": [
       "Ryanair"
      ],
-     "domain": "ryanair.com",
-     "hq": "IE",
      "checked": "2026-11-11"
     },
     {
@@ -13115,7 +13122,7 @@
    "hq": "IL",
    "gdp_rank": 26,
    "source": "https://en.wikipedia.org/wiki/TA-35_Index",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "OPC Energy Ltd",
@@ -13133,11 +13140,11 @@
     {
      "name": "ICL Group Ltd.",
      "wiki": "ICL_Group_Ltd.",
+     "domain": "icl-group.com",
+     "hq": "IL",
      "aliases": [
       "ICL"
      ],
-     "domain": "icl-group.com",
-     "hq": "IL",
      "checked": "2026-11-11"
     },
     {
@@ -13184,11 +13191,11 @@
     {
      "name": "Delek Group",
      "wiki": "Delek_Group",
+     "domain": "delek-group.com",
+     "hq": "IL",
      "aliases": [
       "Delek"
      ],
-     "domain": "delek-group.com",
-     "hq": "IL",
      "checked": "2026-11-11"
     },
     {
@@ -13288,11 +13295,11 @@
     {
      "name": "NICE Ltd.",
      "wiki": "NICE_Ltd.",
+     "domain": "nice.com",
+     "hq": "US",
      "aliases": [
       "NICE"
      ],
-     "domain": "nice.com",
-     "hq": "US",
      "checked": "2026-11-11"
     },
     {
@@ -13301,11 +13308,11 @@
     {
      "name": "Azrieli Group",
      "wiki": "Azrieli_Group",
+     "domain": "azrieli.com",
+     "hq": "IL",
      "aliases": [
       "Azrieli"
      ],
-     "domain": "azrieli.com",
-     "hq": "IL",
      "checked": "2026-11-11"
     },
     {
@@ -13337,11 +13344,11 @@
     {
      "name": "Strauss Group",
      "wiki": "Strauss_Group",
+     "domain": "strauss-group.com",
+     "hq": "IL",
      "aliases": [
       "Strauss"
      ],
-     "domain": "strauss-group.com",
-     "hq": "IL",
      "checked": "2026-11-11"
     },
     {
@@ -13354,7 +13361,7 @@
    "hq": "AT",
    "gdp_rank": 27,
    "source": "https://en.wikipedia.org/wiki/Austrian_Traded_Index",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Erste Bank",
@@ -13408,11 +13415,11 @@
     {
      "name": "Raiffeisen International",
      "wiki": "Raiffeisen_Bank_International",
+     "domain": "rbinternational.com",
+     "hq": "AT",
      "aliases": [
       "Raiffeisen"
      ],
-     "domain": "rbinternational.com",
-     "hq": "AT",
      "checked": "2026-11-11"
     },
     {
@@ -13432,11 +13439,11 @@
     {
      "name": "EVN Group",
      "wiki": "EVN_Group",
+     "domain": "evn.at",
+     "hq": "AT",
      "aliases": [
       "EVN"
      ],
-     "domain": "evn.at",
-     "hq": "AT",
      "checked": "2026-11-11"
     },
     {
@@ -13456,11 +13463,11 @@
     {
      "name": "Vienna Insurance Group",
      "wiki": "Vienna_Insurance_Group",
+     "domain": "vig.com",
+     "hq": "AT",
      "aliases": [
       "Vienna Insurance"
      ],
-     "domain": "vig.com",
-     "hq": "AT",
      "checked": "2026-11-11"
     },
     {
@@ -13473,11 +13480,11 @@
     {
      "name": "Uniqa Insurance Group",
      "wiki": "Uniqa_Insurance_Group",
+     "domain": "uniqagroup.com",
+     "hq": "AT",
      "aliases": [
       "Uniqa Insurance"
      ],
-     "domain": "uniqagroup.com",
-     "hq": "AT",
      "checked": "2026-11-11"
     },
     {
@@ -13504,11 +13511,11 @@
     {
      "name": "Do & Co",
      "wiki": "Do_&_Co",
+     "domain": "doco.com",
+     "hq": "AT",
      "aliases": [
       "Do"
      ],
-     "domain": "doco.com",
-     "hq": "AT",
      "checked": "2026-11-11"
     }
    ]
@@ -13518,26 +13525,26 @@
    "hq": "SG",
    "gdp_rank": 28,
    "source": "https://en.wikipedia.org/wiki/Straits_Times_Index",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "CapitaLand Ascendas REIT",
      "wiki": "CapitaLand",
+     "domain": "capitaland.com",
+     "hq": "SG",
      "aliases": [
       "CapitaLand Ascendas"
      ],
-     "domain": "capitaland.com",
-     "hq": "SG",
      "checked": "2026-11-11"
     },
     {
      "name": "CapitaLand Integrated Commercial Trust",
      "wiki": "CapitaLand",
+     "domain": "capitaland.com",
+     "hq": "SG",
      "aliases": [
       "CapitaLand Integrated Commercial"
      ],
-     "domain": "capitaland.com",
-     "hq": "SG",
      "checked": "2026-11-11"
     },
     {
@@ -13550,91 +13557,91 @@
     {
      "name": "City Developments Limited",
      "wiki": "City_Developments_Limited",
+     "domain": "cdl.com.sg",
+     "hq": "SG",
      "aliases": [
       "City Developments"
      ],
-     "domain": "cdl.com.sg",
-     "hq": "SG",
      "checked": "2026-11-11"
     },
     {
      "name": "DBS Group Holdings",
      "wiki": "DBS_Bank",
+     "domain": "dbs.com.sg",
+     "hq": "SG",
      "aliases": [
       "DBS"
      ],
-     "domain": "dbs.com.sg",
-     "hq": "SG",
      "checked": "2026-11-11"
     },
     {
      "name": "DFI Retail Group Holdings Limited",
      "wiki": "DFI_Retail_Group",
+     "domain": "dfiretailgroup.com",
+     "hq": "SG",
      "aliases": [
       "DFI Retail"
      ],
-     "domain": "dfiretailgroup.com",
-     "hq": "SG",
      "checked": "2026-11-11"
     },
     {
      "name": "Frasers Centrepoint Trust",
      "wiki": "Frasers_Property",
+     "domain": "frasersproperty.com",
+     "hq": "SG",
      "aliases": [
       "Frasers Centrepoint"
      ],
-     "domain": "frasersproperty.com",
-     "hq": "SG",
      "checked": "2026-11-11"
     },
     {
      "name": "Frasers Logistics & Commercial Trust",
      "wiki": "Frasers_Property",
+     "domain": "frasersproperty.com",
+     "hq": "SG",
      "aliases": [
       "Frasers Logistics & Commercial"
      ],
-     "domain": "frasersproperty.com",
-     "hq": "SG",
      "checked": "2026-11-11"
     },
     {
      "name": "Genting Singapore PLC",
      "wiki": "Genting_Singapore_PLC",
+     "domain": "gentingsingapore.com",
+     "hq": "SG",
      "aliases": [
       "Genting Singapore"
      ],
-     "domain": "gentingsingapore.com",
-     "hq": "SG",
      "checked": "2026-11-11"
     },
     {
      "name": "Hongkong Land Holdings",
      "wiki": "Hongkong_Land",
+     "domain": "hkland.com",
+     "hq": "HK",
      "aliases": [
       "Hongkong Land"
      ],
-     "domain": "hkland.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
      "name": "Jardine Matheson Holdings Limited",
      "wiki": "Jardine_Matheson",
+     "domain": "jardines.com",
+     "hq": "HK",
      "aliases": [
       "Jardine Matheson"
      ],
-     "domain": "jardines.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
      "name": "Keppel Corporation",
      "wiki": "Keppel_Corporation",
+     "domain": "keppel.com",
+     "hq": "SG",
      "aliases": [
       "Keppel"
      ],
-     "domain": "keppel.com",
-     "hq": "SG",
      "checked": "2026-11-11"
     },
     {
@@ -13646,31 +13653,31 @@
     {
      "name": "Mapletree Industrial Trust",
      "wiki": "Mapletree_Investments",
+     "domain": "mapletree.com.sg",
+     "hq": "SG",
      "aliases": [
       "Mapletree Industrial"
      ],
-     "domain": "mapletree.com.sg",
-     "hq": "SG",
      "checked": "2026-11-11"
     },
     {
      "name": "Mapletree Logistics Trust",
      "wiki": "Mapletree_Investments",
+     "domain": "mapletree.com.sg",
+     "hq": "SG",
      "aliases": [
       "Mapletree Logistics"
      ],
-     "domain": "mapletree.com.sg",
-     "hq": "SG",
      "checked": "2026-11-11"
     },
     {
      "name": "Mapletree Pan Asia Commercial Trust",
      "wiki": "Mapletree_Investments",
+     "domain": "mapletree.com.sg",
+     "hq": "SG",
      "aliases": [
       "Mapletree Pan Asia Commercial"
      ],
-     "domain": "mapletree.com.sg",
-     "hq": "SG",
      "checked": "2026-11-11"
     },
     {
@@ -13690,11 +13697,11 @@
     {
      "name": "Seatrium Limited",
      "wiki": "Seatrium",
+     "domain": "seatrium.com",
+     "hq": "SG",
      "aliases": [
       "Seatrium"
      ],
-     "domain": "seatrium.com",
-     "hq": "SG",
      "checked": "2026-11-11"
     },
     {
@@ -13752,11 +13759,11 @@
     {
      "name": "UOL Group",
      "wiki": "UOL_Group",
+     "domain": "uol.com.sg",
+     "hq": "SG",
      "aliases": [
       "UOL"
      ],
-     "domain": "uol.com.sg",
-     "hq": "SG",
      "checked": "2026-11-11"
     },
     {
@@ -13768,10 +13775,10 @@
     {
      "name": "Wilmar International",
      "wiki": "Wilmar_International",
+     "domain": "wilmar-international.com",
      "aliases": [
       "Wilmar"
      ],
-     "domain": "wilmar-international.com",
      "checked": "2026-11-11"
     },
     {
@@ -13787,7 +13794,7 @@
    "hq": "TH",
    "gdp_rank": 29,
    "source": "https://en.wikipedia.org/wiki/SET50_Index",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Advanced Info Service",
@@ -13806,10 +13813,10 @@
     {
      "name": "Asset World Corp",
      "wiki": "Asset_World_Corp",
+     "hq": "TH",
      "aliases": [
       "Asset World"
      ],
-     "hq": "TH",
      "checked": "2026-11-11"
     },
     {
@@ -13829,11 +13836,11 @@
     {
      "name": "Bangchak Corporation",
      "wiki": "Bangchak_Corporation",
+     "domain": "bangchak.co.th",
+     "hq": "TH",
      "aliases": [
       "Bangchak"
      ],
-     "domain": "bangchak.co.th",
-     "hq": "TH",
      "checked": "2026-11-11"
     },
     {
@@ -13862,11 +13869,11 @@
     {
      "name": "BTS Group Holdings",
      "wiki": "BTS_Group_Holdings",
+     "domain": "btsgroup.co.th",
+     "hq": "TH",
      "aliases": [
       "BTS"
      ],
-     "domain": "btsgroup.co.th",
-     "hq": "TH",
      "checked": "2026-11-11"
     },
     {
@@ -13905,11 +13912,11 @@
     {
      "name": "Central Retail Corporation",
      "wiki": "Central_Retail_Corporation",
+     "domain": "centralgroup.com",
+     "hq": "TH",
      "aliases": [
       "Central Retail"
      ],
-     "domain": "centralgroup.com",
-     "hq": "TH",
      "checked": "2026-11-11"
     },
     {
@@ -13988,11 +13995,11 @@
     {
      "name": "Minor International",
      "wiki": "Minor_International",
+     "domain": "minor.com",
+     "hq": "TH",
      "aliases": [
       "Minor"
      ],
-     "domain": "minor.com",
-     "hq": "TH",
      "checked": "2026-11-11"
     },
     {
@@ -14049,11 +14056,11 @@
     {
      "name": "Siam Cement Group",
      "wiki": "Siam_Cement_Group",
+     "domain": "scg.com",
+     "hq": "TH",
      "aliases": [
       "Siam Cement"
      ],
-     "domain": "scg.com",
-     "hq": "TH",
      "checked": "2026-11-11"
     },
     {
@@ -14091,12 +14098,12 @@
     {
      "name": "TRUE Corporation",
      "wiki": "True_Corporation",
+     "domain": "true.th",
+     "hq": "TH",
      "aliases": [
       "TRUE",
       "True (since in 2004)"
      ],
-     "domain": "true.th",
-     "hq": "TH",
      "checked": "2026-11-11"
     },
     {
@@ -14109,11 +14116,11 @@
     {
      "name": "Thai Union Group",
      "wiki": "Thai_Union_Group",
+     "domain": "thaiunion.com",
+     "hq": "TH",
      "aliases": [
       "Thai Union"
      ],
-     "domain": "thaiunion.com",
-     "hq": "TH",
      "checked": "2026-11-11"
     },
     {
@@ -14136,7 +14143,7 @@
    "hq": "NO",
    "gdp_rank": 30,
    "source": "https://en.wikipedia.org/wiki/OBX_Index",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Aker BP",
@@ -14183,30 +14190,30 @@
     {
      "name": "Golden Ocean Group",
      "wiki": "Golden_Ocean_Group",
+     "domain": "goldenocean.bm",
      "aliases": [
       "Golden Ocean"
      ],
-     "domain": "goldenocean.bm",
      "checked": "2026-11-11"
     },
     {
      "name": "Hafnia Limited",
      "wiki": "BW_Group",
+     "domain": "bw-group.com",
+     "hq": "NO",
      "aliases": [
       "Hafnia"
      ],
-     "domain": "bw-group.com",
-     "hq": "NO",
      "checked": "2026-11-11"
     },
     {
      "name": "Höegh Autoliners ASA",
      "wiki": "Leif_Höegh_&_Co",
+     "domain": "hoegh.com",
+     "hq": "NO",
      "aliases": [
       "Höegh Autoliners"
      ],
-     "domain": "hoegh.com",
-     "hq": "NO",
      "checked": "2026-11-11"
     },
     {
@@ -14283,11 +14290,11 @@
     {
      "name": "TGS ASA",
      "wiki": "TGS-NOPEC_Geophysical_Company",
+     "domain": "tgs.com",
+     "hq": "NO",
      "aliases": [
       "TGS"
      ],
-     "domain": "tgs.com",
-     "hq": "NO",
      "checked": "2026-11-11"
     },
     {
@@ -14300,11 +14307,11 @@
     {
      "name": "Vår Energi ASA",
      "wiki": "Vår_Energi",
+     "domain": "varenergi.no",
+     "hq": "NO",
      "aliases": [
       "Vår Energi"
      ],
-     "domain": "varenergi.no",
-     "hq": "NO",
      "checked": "2026-11-11"
     },
     {
@@ -14317,11 +14324,11 @@
     {
      "name": "Yara International",
      "wiki": "Yara_International",
+     "domain": "yara.com",
+     "hq": "NO",
      "aliases": [
       "Yara"
      ],
-     "domain": "yara.com",
-     "hq": "NO",
      "checked": "2026-11-11"
     }
    ]
@@ -14331,7 +14338,7 @@
    "hq": "PH",
    "gdp_rank": 31,
    "source": "https://en.wikipedia.org/wiki/PSE_Composite_Index",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Aboitiz Equity Ventures",
@@ -14343,32 +14350,32 @@
     {
      "name": "ACEN Corporation",
      "wiki": "ACEN_Corporation",
+     "domain": "acenrenewables.com",
+     "hq": "PH",
      "aliases": [
       "ACEN",
       "PSE :    ACEN"
      ],
-     "domain": "acenrenewables.com",
-     "hq": "PH",
      "checked": "2026-11-11"
     },
     {
      "name": "AREIT, Inc.",
      "wiki": "AREIT,_Inc.",
+     "domain": "areit.com.ph",
+     "hq": "PH",
      "aliases": [
       "AREIT"
      ],
-     "domain": "areit.com.ph",
-     "hq": "PH",
      "checked": "2026-11-11"
     },
     {
      "name": "Ayala Corporation",
      "wiki": "Ayala_Corporation",
+     "domain": "ayala.com",
+     "hq": "PH",
      "aliases": [
       "Ayala"
      ],
-     "domain": "ayala.com",
-     "hq": "PH",
      "checked": "2026-11-11"
     },
     {
@@ -14422,21 +14429,21 @@
     {
      "name": "DMCI Holdings",
      "wiki": "DMCI_Holdings",
+     "domain": "dmcihomes.com",
+     "hq": "PH",
      "aliases": [
       "DMCI"
      ],
-     "domain": "dmcihomes.com",
-     "hq": "PH",
      "checked": "2026-11-11"
     },
     {
      "name": "Emperador, Inc.",
      "wiki": "Emperador,_Inc.",
+     "domain": "allianceglobalinc.com",
+     "hq": "PH",
      "aliases": [
       "Emperador"
      ],
-     "domain": "allianceglobalinc.com",
-     "hq": "PH",
      "checked": "2026-11-11"
     },
     {
@@ -14463,33 +14470,33 @@
     {
      "name": "JG Summit Holdings",
      "wiki": "JG_Summit_Holdings",
+     "domain": "jgsummit.com.ph",
+     "hq": "PH",
      "aliases": [
       "JG Summit"
      ],
-     "domain": "jgsummit.com.ph",
-     "hq": "PH",
      "checked": "2026-11-11"
     },
     {
      "name": "Jollibee Foods Corporation",
      "wiki": "Jollibee_Foods_Corporation",
+     "domain": "jollibeegroup.com",
+     "hq": "PH",
      "aliases": [
       "Jollibee Foods",
       "Jollibee Group"
      ],
-     "domain": "jollibeegroup.com",
-     "hq": "PH",
      "checked": "2026-11-11"
     },
     {
      "name": "LT Group",
      "wiki": "LT_Group",
+     "domain": "ltg.com.ph",
+     "hq": "PH",
      "aliases": [
       "LT",
       "LT Group"
      ],
-     "domain": "ltg.com.ph",
-     "hq": "PH",
      "checked": "2026-11-11"
     },
     {
@@ -14546,22 +14553,22 @@
     {
      "name": "San Miguel Corporation",
      "wiki": "San_Miguel_Corporation",
+     "domain": "sanmiguel.com.ph",
+     "hq": "PH",
      "aliases": [
       "San Miguel",
       "San Miguel, SMC"
      ],
-     "domain": "sanmiguel.com.ph",
-     "hq": "PH",
      "checked": "2026-11-11"
     },
     {
      "name": "Semirara Mining and Power Corporation",
      "wiki": "Semirara_Mining_and_Power_Corporation",
+     "domain": "semiraramining.com",
+     "hq": "PH",
      "aliases": [
       "Semirara Mining and Power"
      ],
-     "domain": "semiraramining.com",
-     "hq": "PH",
      "checked": "2026-11-11"
     },
     {
@@ -14574,11 +14581,11 @@
     {
      "name": "SM Prime Holdings",
      "wiki": "SM_Prime_Holdings",
+     "domain": "smprime.com",
+     "hq": "PH",
      "aliases": [
       "SM Prime"
      ],
-     "domain": "smprime.com",
-     "hq": "PH",
      "checked": "2026-11-11"
     },
     {
@@ -14598,16 +14605,16 @@
    "hq": "DK",
    "gdp_rank": 33,
    "source": "https://en.wikipedia.org/wiki/OMX_Copenhagen_25",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "A.P. Møller-Mærsk (class A)",
      "wiki": "A.P._Møller_Mærsk",
+     "domain": "maersk.com",
+     "hq": "DK",
      "aliases": [
       "A.P. Møller-Mærsk"
      ],
-     "domain": "maersk.com",
-     "hq": "DK",
      "checked": "2026-11-11"
     },
     {
@@ -14627,11 +14634,11 @@
     {
      "name": "Carlsberg Group",
      "wiki": "Carlsberg_Group",
+     "domain": "carlsberggroup.com",
+     "hq": "DK",
      "aliases": [
       "Carlsberg"
      ],
-     "domain": "carlsberggroup.com",
-     "hq": "DK",
      "checked": "2026-11-11"
     },
     {
@@ -14665,11 +14672,11 @@
     {
      "name": "FLSmidth & Co.",
      "wiki": "FLSmidth_&_Co.",
+     "domain": "flsmidth.com",
+     "hq": "DK",
      "aliases": [
       "FLSmidth"
      ],
-     "domain": "flsmidth.com",
-     "hq": "DK",
      "checked": "2026-11-11"
     },
     {
@@ -14710,11 +14717,11 @@
     {
      "name": "Nordea Bank Abp",
      "wiki": "Nordea",
+     "domain": "nordea.com",
+     "hq": "FI",
      "aliases": [
       "Nordea Bank"
      ],
-     "domain": "nordea.com",
-     "hq": "FI",
      "checked": "2026-11-11"
     },
     {
@@ -14747,11 +14754,11 @@
     {
      "name": "Rockwool International",
      "wiki": "Rockwool_International",
+     "domain": "rockwoolgroup.com",
+     "hq": "DK",
      "aliases": [
       "Rockwool"
      ],
-     "domain": "rockwoolgroup.com",
-     "hq": "DK",
      "checked": "2026-11-11"
     },
     {
@@ -14794,7 +14801,7 @@
    "hq": "MY",
    "gdp_rank": 34,
    "source": "https://en.wikipedia.org/wiki/FTSE_Bursa_Malaysia_KLCI",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "99 SPEED MART RETAIL HOLDINGS BERHAD",
@@ -14859,11 +14866,11 @@
     {
      "name": "Malayan Banking Berhad",
      "wiki": "Maybank",
+     "domain": "maybank.com",
+     "hq": "MY",
      "aliases": [
       "Malayan Banking"
      ],
-     "domain": "maybank.com",
-     "hq": "MY",
      "checked": "2026-11-11"
     },
     {
@@ -14988,7 +14995,7 @@
    "hq": "CO",
    "gdp_rank": 35,
    "source": "https://en.wikipedia.org/wiki/COLCAP",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Banco de Bogotá",
@@ -15112,26 +15119,26 @@
    "hq": "HK",
    "gdp_rank": 36,
    "source": "https://en.wikipedia.org/wiki/Hang_Seng_Index",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "HSBC Holdings plc",
      "wiki": "HSBC_Holdings_plc",
+     "domain": "hsbc.com",
+     "hq": "GB",
      "aliases": [
       "HSBC"
      ],
-     "domain": "hsbc.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
      "name": "HKEx Limited",
      "wiki": "Hong_Kong_Exchanges_and_Clearing",
+     "domain": "hkex.com.hk",
+     "hq": "HK",
      "aliases": [
       "HKEx"
      ],
-     "domain": "hkex.com.hk",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
@@ -15144,11 +15151,11 @@
     {
      "name": "AIA Group Limited",
      "wiki": "AIA_Group_Limited",
+     "domain": "aia.com",
+     "hq": "HK",
      "aliases": [
       "AIA"
      ],
-     "domain": "aia.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
@@ -15168,11 +15175,11 @@
     {
      "name": "BOC Hong Kong (Holdings) Ltd",
      "wiki": "Bank_of_China_(Hong_Kong)",
+     "domain": "bochk.com",
+     "hq": "HK",
      "aliases": [
       "BOC Hong Kong (Holdings)"
      ],
-     "domain": "bochk.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
@@ -15191,41 +15198,41 @@
     {
      "name": "Bank of China Ltd",
      "wiki": "Bank_of_China",
+     "domain": "boc.cn",
+     "hq": "CN",
      "aliases": [
       "Bank of China"
      ],
-     "domain": "boc.cn",
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
      "name": "CLP Holdings Limited",
      "wiki": "CLP_Holdings",
+     "hq": "HK",
      "aliases": [
       "CLP"
      ],
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
      "name": "Hong Kong and China Gas Company Limited",
      "wiki": "Hong_Kong_and_China_Gas_Company_Limited",
+     "domain": "towngas.com",
+     "hq": "HK",
      "aliases": [
       "Hong Kong and China Gas",
       "Towngas"
      ],
-     "domain": "towngas.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
      "name": "Power Assets Holdings Limited",
      "wiki": "Power_Assets_Holdings_Limited",
+     "domain": "powerassets.com",
+     "hq": "HK",
      "aliases": [
       "Power Assets"
      ],
-     "domain": "powerassets.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
@@ -15238,11 +15245,11 @@
     {
      "name": "Cheung Kong Infrastructure Holdings Limited",
      "wiki": "Cheung_Kong_Infrastructure_Holdings",
+     "domain": "cki.com.hk",
+     "hq": "HK",
      "aliases": [
       "Cheung Kong Infrastructure"
      ],
-     "domain": "cki.com.hk",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
@@ -15255,49 +15262,49 @@
     {
      "name": "Henderson Land Development Company Limited",
      "wiki": "Henderson_Land_Development",
+     "domain": "hld.com",
+     "hq": "HK",
      "aliases": [
       "Henderson Land Development"
      ],
-     "domain": "hld.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
      "name": "Sun Hung Kai Properties Limited",
      "wiki": "Sun_Hung_Kai_Properties",
+     "hq": "HK",
      "aliases": [
       "Sun Hung Kai Properties"
      ],
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
      "name": "Hang Lung Properties Limited",
      "wiki": "Hang_Lung_Properties",
+     "domain": "hanglung.com",
+     "hq": "HK",
      "aliases": [
       "Hang Lung Properties"
      ],
-     "domain": "hanglung.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
      "name": "China Overseas Land & Investment Limited",
      "wiki": "China_Overseas_Land_&_Investment_Limited",
+     "hq": "CN",
      "aliases": [
       "China Overseas Land & Investment"
      ],
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
      "name": "Link REIT",
      "wiki": "Link_REIT",
+     "domain": "linkreit.com",
+     "hq": "HK",
      "aliases": [
       "Link"
      ],
-     "domain": "linkreit.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
@@ -15308,21 +15315,21 @@
     {
      "name": "China Resources Land Limited",
      "wiki": "China_Resources_Land_Limited",
+     "domain": "crland.com.hk",
+     "hq": "CN",
      "aliases": [
       "China Resources Land"
      ],
-     "domain": "crland.com.hk",
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
      "name": "CK Asset Holdings",
      "wiki": "CK_Asset_Holdings",
+     "domain": "ckah.com",
+     "hq": "HK",
      "aliases": [
       "CK Asset"
      ],
-     "domain": "ckah.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
@@ -15338,41 +15345,41 @@
     {
      "name": "Wharf Real Estate Investment Company Limited",
      "wiki": "Wharf_Real_Estate_Investment_Company_Limited",
+     "hq": "CN",
      "aliases": [
       "Wharf REIC",
       "Wharf Real Estate Investment"
      ],
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
      "name": "CK Hutchison Holdings Limited",
      "wiki": "CK_Hutchison_Holdings",
+     "domain": "ckh.com.hk",
+     "hq": "HK",
      "aliases": [
       "CK Hutchison"
      ],
-     "domain": "ckh.com.hk",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
      "name": "Galaxy Entertainment Group Ltd.",
      "wiki": "Galaxy_Entertainment_Group",
+     "domain": "galaxyentertainment.com",
+     "hq": "HK",
      "aliases": [
       "Galaxy Entertainment"
      ],
-     "domain": "galaxyentertainment.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
      "name": "MTR Corporation Ltd",
      "wiki": "MTR_Corporation",
+     "domain": "mtr.com.hk",
+     "hq": "HK",
      "aliases": [
       "MTR"
      ],
-     "domain": "mtr.com.hk",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
@@ -15392,11 +15399,11 @@
     {
      "name": "CITIC Limited",
      "wiki": "CITIC_Limited",
+     "domain": "citic.com",
+     "hq": "HK",
      "aliases": [
       "CITIC"
      ],
-     "domain": "citic.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
@@ -15409,11 +15416,11 @@
     {
      "name": "WH Group",
      "wiki": "WH_Group",
+     "domain": "wh-group.com",
+     "hq": "HK",
      "aliases": [
       "WH"
      ],
-     "domain": "wh-group.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
@@ -15426,21 +15433,21 @@
     {
      "name": "Midea Group",
      "wiki": "Midea_Group",
+     "hq": "CN",
      "aliases": [
       "Midea"
      ],
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
      "name": "Orient Overseas (International) Limited",
      "wiki": "Orient_Overseas_(International)_Limited",
+     "hq": "CN",
      "aliases": [
       "Orient Overseas (International)",
       "list-style:none",
       "margin:0"
      ],
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
@@ -15457,11 +15464,11 @@
     {
      "name": "Sinopec Corp",
      "wiki": "Sinopec",
+     "domain": "sinopecgroup.com",
+     "hq": "CN",
      "aliases": [
       "Sinopec"
      ],
-     "domain": "sinopecgroup.com",
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
@@ -15474,11 +15481,11 @@
     {
      "name": "Tencent Holdings Limited",
      "wiki": "Tencent_Holdings_Limited",
+     "domain": "tencent.com",
+     "hq": "CN",
      "aliases": [
       "Tencent"
      ],
-     "domain": "tencent.com",
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
@@ -15490,11 +15497,11 @@
     {
      "name": "PetroChina Company Limited",
      "wiki": "PetroChina",
+     "domain": "petrochina.com.cn",
+     "hq": "CN",
      "aliases": [
       "PetroChina"
      ],
-     "domain": "petrochina.com.cn",
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
@@ -15507,29 +15514,29 @@
     {
      "name": "Zhongsheng Group",
      "wiki": "Zhongsheng_Group",
+     "hq": "CN",
      "aliases": [
       "Zhongsheng"
      ],
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
      "name": "CNOOC Limited",
      "wiki": "CNOOC_Limited",
+     "domain": "cnoocltd.com",
+     "hq": "CN",
      "aliases": [
       "CNOOC"
      ],
-     "domain": "cnoocltd.com",
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
      "name": "China Mobile Ltd",
      "wiki": "China_Mobile",
+     "hq": "CN",
      "aliases": [
       "China Mobile"
      ],
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
@@ -15541,11 +15548,11 @@
     {
      "name": "Semiconductor Manufacturing International Corporation",
      "wiki": "Semiconductor_Manufacturing_International_Corporation",
+     "domain": "smics.com",
+     "hq": "CN",
      "aliases": [
       "Semiconductor Manufacturing"
      ],
-     "domain": "smics.com",
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
@@ -15565,11 +15572,11 @@
     {
      "name": "Hengan International Group Co. Ltd",
      "wiki": "Hengan_International",
+     "domain": "hengan.com",
+     "hq": "CN",
      "aliases": [
       "Hengan"
      ],
-     "domain": "hengan.com",
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
@@ -15582,11 +15589,11 @@
     {
      "name": "CSPC Pharmaceutical Group",
      "wiki": "CSPC_Pharmaceutical_Group",
+     "domain": "e-cspc.com",
+     "hq": "HK",
      "aliases": [
       "CSPC Pharmaceutical"
      ],
-     "domain": "e-cspc.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
@@ -15607,21 +15614,21 @@
     {
      "name": "BYD Company",
      "wiki": "BYD_Company",
+     "domain": "bydglobal.com",
+     "hq": "CN",
      "aliases": [
       "BYD"
      ],
-     "domain": "bydglobal.com",
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
      "name": "China Hongqiao Group",
      "wiki": "China_Hongqiao_Group",
+     "domain": "hongqiaochina.com",
+     "hq": "HK",
      "aliases": [
       "China Hongqiao"
      ],
-     "domain": "hongqiaochina.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
@@ -15680,11 +15687,11 @@
     {
      "name": "Shenzhou International",
      "wiki": "Shenzhou_International",
+     "domain": "shenzhouintl.com",
+     "hq": "HK",
      "aliases": [
       "Shenzhou"
      ],
-     "domain": "shenzhouintl.com",
-     "hq": "HK",
      "checked": "2026-11-11"
     },
     {
@@ -15741,11 +15748,11 @@
     {
      "name": "Hansoh Pharmaceutical Group",
      "wiki": "Hansoh_Pharmaceutical_Group",
+     "domain": "hspharm.com",
+     "hq": "CN",
      "aliases": [
       "Hansoh Pharmaceutical"
      ],
-     "domain": "hspharm.com",
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
@@ -15792,20 +15799,20 @@
     {
      "name": "Trip.com Group",
      "wiki": "Trip.com_Group",
+     "domain": "trip.com",
+     "hq": "CN",
      "aliases": [
       "Trip.com"
      ],
-     "domain": "trip.com",
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
      "name": "Alibaba Group",
      "wiki": "Alibaba_Group",
+     "hq": "CN",
      "aliases": [
       "Alibaba"
      ],
-     "hq": "CN",
      "checked": "2026-11-11"
     },
     {
@@ -15829,16 +15836,16 @@
    "hq": "ZA",
    "gdp_rank": 37,
    "source": "https://en.wikipedia.org/wiki/FTSE/JSE_Top_40_Index",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Absa Group",
      "wiki": "Absa_Group",
+     "domain": "absa.africa",
+     "hq": "ZA",
      "aliases": [
       "Absa"
      ],
-     "domain": "absa.africa",
-     "hq": "ZA",
      "checked": "2026-11-11"
     },
     {
@@ -15882,11 +15889,11 @@
     {
      "name": "Bidvest Group",
      "wiki": "Bidvest_Group",
+     "domain": "bidvest.com",
+     "hq": "ZA",
      "aliases": [
       "Bidvest"
      ],
-     "domain": "bidvest.com",
-     "hq": "ZA",
      "checked": "2026-11-11"
     },
     {
@@ -15965,11 +15972,11 @@
     {
      "name": "Investec Ltd",
      "wiki": "Investec",
+     "domain": "investec.com",
+     "hq": "GB",
      "aliases": [
       "Investec"
      ],
-     "domain": "investec.com",
-     "hq": "GB",
      "checked": "2026-11-11"
     },
     {
@@ -15982,21 +15989,21 @@
     {
      "name": "Mr Price Group",
      "wiki": "Mr_Price_Group",
+     "domain": "mrpricegroup.com",
+     "hq": "ZA",
      "aliases": [
       "Mr Price"
      ],
-     "domain": "mrpricegroup.com",
-     "hq": "ZA",
      "checked": "2026-11-11"
     },
     {
      "name": "MTN Group",
      "wiki": "MTN_Group",
+     "domain": "mtn.com",
+     "hq": "ZA",
      "aliases": [
       "MTN"
      ],
-     "domain": "mtn.com",
-     "hq": "ZA",
      "checked": "2026-11-11"
     },
     {
@@ -16119,11 +16126,11 @@
     {
      "name": "Woolworths Holdings",
      "wiki": "Woolworths_South_Africa",
+     "domain": "woolworthsholdings.co.za",
+     "hq": "ZA",
      "aliases": [
       "Woolworths"
      ],
-     "domain": "woolworthsholdings.co.za",
-     "hq": "ZA",
      "checked": "2026-11-11"
     }
    ]
@@ -16133,7 +16140,7 @@
    "hq": "PK",
    "gdp_rank": 40,
    "source": "https://en.wikipedia.org/wiki/KSE_100_Index",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Abbott",
@@ -16172,11 +16179,11 @@
     {
      "name": "Arif Habib Corp",
      "wiki": "Arif_Habib_Corporation",
+     "domain": "arifhabib.com.pk",
+     "hq": "PK",
      "aliases": [
       "Arif Habib"
      ],
-     "domain": "arifhabib.com.pk",
-     "hq": "PK",
      "checked": "2026-11-11"
     },
     {
@@ -16295,11 +16302,11 @@
     {
      "name": "Engro Holdings",
      "wiki": "Engro_Holdings",
+     "domain": "engro.com",
+     "hq": "PK",
      "aliases": [
       "Engro"
      ],
-     "domain": "engro.com",
-     "hq": "PK",
      "checked": "2026-11-11"
     },
     {
@@ -16312,11 +16319,11 @@
     {
      "name": "Fatima Fertilizer Company",
      "wiki": "Fatima_Fertilizer_Company",
+     "domain": "fatima-group.com",
+     "hq": "PK",
      "aliases": [
       "Fatima Fertilizer"
      ],
-     "domain": "fatima-group.com",
-     "hq": "PK",
      "checked": "2026-11-11"
     },
     {
@@ -16329,11 +16336,11 @@
     {
      "name": "Fauji Fertilizer Company",
      "wiki": "Fauji_Fertilizer_Company",
+     "domain": "ffc.com.pk",
+     "hq": "PK",
      "aliases": [
       "Fauji Fertilizer"
      ],
-     "domain": "ffc.com.pk",
-     "hq": "PK",
      "checked": "2026-11-11"
     },
     {
@@ -16468,31 +16475,31 @@
     {
      "name": "Interloop Limited",
      "wiki": "Interloop_Limited",
+     "domain": "interloop-pk.com",
+     "hq": "PK",
      "aliases": [
       "Interloop"
      ],
-     "domain": "interloop-pk.com",
-     "hq": "PK",
      "checked": "2026-11-11"
     },
     {
      "name": "International Industries Limited",
      "wiki": "International_Industries_Limited",
+     "domain": "isl.com.pk",
+     "hq": "PK",
      "aliases": [
       "International Industries"
      ],
-     "domain": "isl.com.pk",
-     "hq": "PK",
      "checked": "2026-11-11"
     },
     {
      "name": "International Steels Limited",
      "wiki": "International_Steels_Limited",
+     "domain": "isl.com.pk",
+     "hq": "PK",
      "aliases": [
       "International Steels"
      ],
-     "domain": "isl.com.pk",
-     "hq": "PK",
      "checked": "2026-11-11"
     },
     {
@@ -16626,11 +16633,11 @@
     {
      "name": "Packages Limited",
      "wiki": "Packages_Limited",
+     "domain": "packages.com.pk",
+     "hq": "PK",
      "aliases": [
       "Packages"
      ],
-     "domain": "packages.com.pk",
-     "hq": "PK",
      "checked": "2026-11-11"
     },
     {
@@ -16709,11 +16716,11 @@
     {
      "name": "Pakistan Tobacco Company",
      "wiki": "Pakistan_Tobacco_Company",
+     "domain": "ptc.com.pk",
+     "hq": "PK",
      "aliases": [
       "Pakistan Tobacco"
      ],
-     "domain": "ptc.com.pk",
-     "hq": "PK",
      "checked": "2026-11-11"
     },
     {
@@ -16790,12 +16797,12 @@
     {
      "name": "Systems Limited",
      "wiki": "Systems_Limited",
+     "domain": "systemsltd.com",
+     "hq": "PK",
      "aliases": [
       "SYS",
       "Systems"
      ],
-     "domain": "systemsltd.com",
-     "hq": "PK",
      "checked": "2026-11-11"
     },
     {
@@ -16807,11 +16814,11 @@
     {
      "name": "Thal Limited",
      "wiki": "Thal_Limited",
+     "domain": "hoh.net",
+     "hq": "PK",
      "aliases": [
       "Thal"
      ],
-     "domain": "hoh.net",
-     "hq": "PK",
      "checked": "2026-11-11"
     },
     {
@@ -16848,7 +16855,7 @@
    "hq": "PT",
    "gdp_rank": 43,
    "source": "https://en.wikipedia.org/wiki/PSI-20",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Altri",
@@ -16970,7 +16977,7 @@
    "hq": "FI",
    "gdp_rank": 44,
    "source": "https://en.wikipedia.org/wiki/OMX_Helsinki_25",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Elisa",
@@ -17016,11 +17023,11 @@
     {
      "name": "Kesko B",
      "wiki": "Kesko",
+     "domain": "kesko.fi",
+     "hq": "FI",
      "aliases": [
       "Kesko"
      ],
-     "domain": "kesko.fi",
-     "hq": "FI",
      "checked": "2026-11-11"
     },
     {
@@ -17095,21 +17102,21 @@
     {
      "name": "Qt Group",
      "wiki": "The_Qt_Company",
+     "domain": "qt.io",
+     "hq": "FI",
      "aliases": [
       "Qt"
      ],
-     "domain": "qt.io",
-     "hq": "FI",
      "checked": "2026-11-11"
     },
     {
      "name": "Sampo A",
      "wiki": "Sampo_Group",
+     "domain": "sampo.com",
+     "hq": "FI",
      "aliases": [
       "Sampo"
      ],
-     "domain": "sampo.com",
-     "hq": "FI",
      "checked": "2026-11-11"
     },
     {
@@ -17154,16 +17161,16 @@
    "hq": "NZ",
    "gdp_rank": 45,
    "source": "https://en.wikipedia.org/wiki/S%26P/NZX_50_Index",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Auckland International Airport Limited",
      "wiki": "Auckland_International_Airport_Limited",
+     "domain": "aucklandairport.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Auckland International Airport"
      ],
-     "domain": "aucklandairport.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
@@ -17177,11 +17184,11 @@
     {
      "name": "ANZ Group Holdings Limited",
      "wiki": "ANZ_(bank)",
+     "domain": "anz.com.au",
+     "hq": "AU",
      "aliases": [
       "ANZ"
      ],
-     "domain": "anz.com.au",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -17193,31 +17200,31 @@
     {
      "name": "The a2 Milk Company Limited",
      "wiki": "The_a2_Milk_Company",
+     "domain": "thea2milkcompany.com",
+     "hq": "NZ",
      "aliases": [
       "a2 Milk"
      ],
-     "domain": "thea2milkcompany.com",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Briscoe Group Limited",
      "wiki": "Briscoe_Group",
+     "domain": "briscoegroup.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Briscoe"
      ],
-     "domain": "briscoegroup.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Contact Energy Limited",
      "wiki": "Contact_Energy",
+     "domain": "contact.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Contact Energy"
      ],
-     "domain": "contact.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
@@ -17229,41 +17236,41 @@
     {
      "name": "Chorus Limited",
      "wiki": "Chorus_Limited",
+     "domain": "chorus.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Chorus"
      ],
-     "domain": "chorus.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Ebos Group Limited",
      "wiki": "EBOS_Group",
+     "domain": "ebosgroup.com",
+     "hq": "NZ",
      "aliases": [
       "Ebos"
      ],
-     "domain": "ebosgroup.com",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Fletcher Building Limited",
      "wiki": "Fletcher_Building",
+     "domain": "fletcherbuilding.com",
+     "hq": "NZ",
      "aliases": [
       "Fletcher Building"
      ],
-     "domain": "fletcherbuilding.com",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Fisher & Paykel Healthcare Corporation Limited",
      "wiki": "Fisher_&_Paykel_Healthcare",
+     "domain": "fphcare.com",
+     "hq": "NZ",
      "aliases": [
       "Fisher & Paykel Healthcare"
      ],
-     "domain": "fphcare.com",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
@@ -17282,21 +17289,21 @@
     {
      "name": "Genesis Energy Limited",
      "wiki": "Genesis_Energy_Limited",
+     "domain": "genesisenergy.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Genesis Energy"
      ],
-     "domain": "genesisenergy.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Goodman NZ Ltd & Goodman Property Services Ltd",
      "wiki": "Goodman_Group",
+     "domain": "goodman.com",
+     "hq": "AU",
      "aliases": [
       "Goodman NZ Ltd & Goodman Property Services"
      ],
-     "domain": "goodman.com",
-     "hq": "AU",
      "checked": "2026-11-11"
     },
     {
@@ -17308,31 +17315,31 @@
     {
      "name": "Heartland Group Holdings Limited",
      "wiki": "Heartland_Bank",
+     "domain": "heartland.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Heartland"
      ],
-     "domain": "heartland.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Hallenstein Glasson Holdings Limited",
      "wiki": "Hallensteins_Glassons",
+     "domain": "hallensteinglasson.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Hallenstein Glasson"
      ],
-     "domain": "hallensteinglasson.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Infratil Limited",
      "wiki": "Infratil",
+     "domain": "infratil.com",
+     "hq": "NZ",
      "aliases": [
       "Infratil"
      ],
-     "domain": "infratil.com",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
@@ -17344,52 +17351,52 @@
     {
      "name": "KMD Brands Limited",
      "wiki": "KMD_Brands",
+     "domain": "kmdbrands.com",
+     "hq": "NZ",
      "aliases": [
       "KMD Brands"
      ],
-     "domain": "kmdbrands.com",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Kiwi Property Group Limited",
      "wiki": "Kiwi_Property_Group",
+     "domain": "kp.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Kiwi Property",
       "Kiwi Property Group"
      ],
-     "domain": "kp.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Mercury NZ Limited",
      "wiki": "Mercury_NZ",
+     "domain": "mercury.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Mercury NZ"
      ],
-     "domain": "mercury.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Meridian Energy Limited",
      "wiki": "Meridian_Energy",
+     "domain": "meridianenergy.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Meridian Energy"
      ],
-     "domain": "meridianenergy.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Mainfreight Limited",
      "wiki": "Mainfreight",
+     "domain": "mainfreight.com",
+     "hq": "NZ",
      "aliases": [
       "Mainfreight"
      ],
-     "domain": "mainfreight.com",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
@@ -17403,10 +17410,10 @@
     {
      "name": "NZX Limited",
      "wiki": "NZX",
+     "domain": "nzx.com",
      "aliases": [
       "NZX"
      ],
-     "domain": "nzx.com",
      "checked": "2026-11-11"
     },
     {
@@ -17418,11 +17425,11 @@
     {
      "name": "Precinct Properties NZ & Precinct Properties Investments Ltd",
      "wiki": "Precinct_Properties",
+     "domain": "precinct.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Precinct Properties NZ & Precinct Properties Investments"
      ],
-     "domain": "precinct.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
@@ -17442,11 +17449,11 @@
     {
      "name": "Ryman Healthcare Limited",
      "wiki": "Ryman_Healthcare",
+     "domain": "rymanhealthcare.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Ryman Healthcare"
      ],
-     "domain": "rymanhealthcare.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
@@ -17464,40 +17471,40 @@
     {
      "name": "SkyCity Entertainment Group Limited",
      "wiki": "SkyCity_Entertainment_Group",
+     "domain": "skycityentertainmentgroup.com",
+     "hq": "NZ",
      "aliases": [
       "SkyCity Entertainment"
      ],
-     "domain": "skycityentertainmentgroup.com",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Skellerup Holdings Limited",
      "wiki": "Skellerup",
+     "hq": "NZ",
      "aliases": [
       "Skellerup"
      ],
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Serko Limited",
      "wiki": "Serko",
+     "domain": "serko.com",
+     "hq": "NZ",
      "aliases": [
       "Serko"
      ],
-     "domain": "serko.com",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Sky Network Television Limited",
      "wiki": "Sky_Network_Television",
+     "domain": "sky.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Sky Network Television"
      ],
-     "domain": "sky.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
@@ -17509,31 +17516,31 @@
     {
      "name": "Spark New Zealand Limited",
      "wiki": "Spark_New_Zealand",
+     "domain": "spark.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Spark New Zealand"
      ],
-     "domain": "spark.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Summerset Group Holdings Limited",
      "wiki": "Summerset_Holdings",
+     "domain": "summerset.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Summerset"
      ],
-     "domain": "summerset.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Tourism Holdings Limited",
      "wiki": "Tourism_Holdings",
+     "domain": "thlonline.com",
+     "hq": "NZ",
      "aliases": [
       "Tourism"
      ],
-     "domain": "thlonline.com",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
@@ -17547,31 +17554,31 @@
     {
      "name": "Tower Limited",
      "wiki": "Tower_Insurance",
+     "domain": "tower.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Tower"
      ],
-     "domain": "tower.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Vector Limited",
      "wiki": "Vector_Limited",
+     "domain": "vector.co.nz",
+     "hq": "NZ",
      "aliases": [
       "Vector"
      ],
-     "domain": "vector.co.nz",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
      "name": "Vista Group International Limited",
      "wiki": "Vista_Group",
+     "domain": "vista.co",
+     "hq": "NZ",
      "aliases": [
       "Vista"
      ],
-     "domain": "vista.co",
-     "hq": "NZ",
      "checked": "2026-11-11"
     },
     {
@@ -17589,11 +17596,11 @@
     {
      "name": "Westpac Banking Corporation",
      "wiki": "Westpac",
+     "domain": "westpac.com.au",
+     "hq": "AU",
      "aliases": [
       "Westpac Banking"
      ],
-     "domain": "westpac.com.au",
-     "hq": "AU",
      "checked": "2026-11-11"
     }
    ]
@@ -17603,7 +17610,7 @@
    "hq": "GR",
    "gdp_rank": 46,
    "source": "https://en.wikipedia.org/wiki/FTSE/Athex_Large_Cap",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "Aegean Airlines",
@@ -17636,11 +17643,11 @@
     {
      "name": "Coca-Cola HBC AG",
      "wiki": "Coca-Cola_HBC_AG",
+     "domain": "coca-colahellenic.com",
+     "hq": "CH",
      "aliases": [
       "Coca-Cola HBC"
      ],
-     "domain": "coca-colahellenic.com",
-     "hq": "CH",
      "checked": "2026-11-11"
     },
     {
@@ -17714,11 +17721,11 @@
     {
      "name": "Mytilineos Holdings",
      "wiki": "Mytilineos_Holdings",
+     "domain": "metlen.com",
+     "hq": "GR",
      "aliases": [
       "Mytilineos"
      ],
-     "domain": "metlen.com",
-     "hq": "GR",
      "checked": "2026-11-11"
     },
     {
@@ -17734,11 +17741,11 @@
     {
      "name": "Public Power Corporation",
      "wiki": "Public_Power_Corporation",
+     "domain": "dei.gr",
+     "hq": "GR",
      "aliases": [
       "Public Power"
      ],
-     "domain": "dei.gr",
-     "hq": "GR",
      "checked": "2026-11-11"
     },
     {
@@ -17788,7 +17795,7 @@
    "hq": "HU",
    "gdp_rank": 47,
    "source": "https://en.wikipedia.org/wiki/BUX",
-   "retrieved": "2026-11-11",
+   "retrieved": "2026-12-02",
    "members": [
     {
      "name": "4iG"
@@ -17835,11 +17842,11 @@
     {
      "name": "MOL Group",
      "wiki": "MOL_Group",
+     "domain": "molgroup.info",
+     "hq": "HU",
      "aliases": [
       "MOL"
      ],
-     "domain": "molgroup.info",
-     "hq": "HU",
      "checked": "2026-11-11"
     },
     {

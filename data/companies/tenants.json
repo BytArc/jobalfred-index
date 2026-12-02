@@ -24,6 +24,17 @@
 "source": "companies:aex"
 },
 {
+"ats": "pagelist",
+"key": "www.randstad.com/jobs",
+"data": {
+"pages": [
+"https://www.randstad.com/jobs/"
+],
+"name": "Randstad"
+},
+"source": "companies:aex"
+},
+{
 "ats": "ashby",
 "key": "ThinkingMachines",
 "data": {
@@ -81,6 +92,16 @@
 "host": "ebpm.fa.us2.oraclecloud.com",
 "site": "CX_1",
 "name": "Treasury Wine Estates"
+},
+"source": "companies:asx200"
+},
+{
+"ats": "oracle",
+"key": "ebuu.fa.ap1.oraclecloud.com|CX",
+"data": {
+"host": "ebuu.fa.ap1.oraclecloud.com",
+"site": "CX",
+"name": "Westpac"
 },
 "source": "companies:asx200"
 },
@@ -698,6 +719,14 @@
 "source": "companies:nifty50"
 },
 {
+"ats": "icims",
+"key": "careers-shionogi",
+"data": {
+"name": "Shionogi"
+},
+"source": "companies:nikkei225"
+},
+{
 "ats": "jobs2web",
 "key": "conaservices",
 "data": {
@@ -865,6 +894,17 @@
 "https://www.atlascopcogroup.com/en/careers/jobs/recruitment-process"
 ],
 "name": "Atlas Copco"
+},
+"source": "companies:omxs30"
+},
+{
+"ats": "pagelist",
+"key": "www.saab.com/career/job-opportunities",
+"data": {
+"pages": [
+"https://www.saab.com/career/job-opportunities"
+],
+"name": "Saab"
 },
 "source": "companies:omxs30"
 },
@@ -1657,6 +1697,17 @@
 "host": "ehaa.fa.ca2.oraclecloud.com",
 "site": "CNRL",
 "name": "Canadian Natural Resources"
+},
+"source": "companies:tsx60"
+},
+{
+"ats": "pagelist",
+"key": "www.shopify.com/careers",
+"data": {
+"pages": [
+"https://www.shopify.com/careers"
+],
+"name": "Shopify"
 },
 "source": "companies:tsx60"
 },

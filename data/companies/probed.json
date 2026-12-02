@@ -128,6 +128,15 @@
    "boards": [],
    "checked": "2026-11-11",
    "read": []
+  },
+  "Google DeepMind": {
+   "status": "careers_no_ats",
+   "website": "deepmind.google",
+   "careers": "https://deepmind.google/careers/",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "big4": {
@@ -3909,6 +3918,662 @@
    "boards": [],
    "checked": "2026-11-11",
    "read": []
+  },
+  "AbbVie": {
+   "status": "site_blocked",
+   "website": "abbvie.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Akamai Technologies": {
+   "status": "site_blocked",
+   "website": "akamai.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Allegion": {
+   "status": "ats_blocked",
+   "website": "allegion.com",
+   "careers": "https://www.allegion.com/corp/en/careers.html",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "allegion.wd5|careers"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Amgen": {
+   "status": "ats_blocked",
+   "website": "amgen.com",
+   "careers": "https://careers.amgen.com/en",
+   "note": "",
+   "boards": [
+    [
+     "eightfold",
+     "amgen"
+    ],
+    [
+     "workday",
+     "amgen.wd1|careers"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Aptiv": {
+   "status": "careers_no_ats",
+   "website": "aptiv.com",
+   "careers": "https://www.aptiv.com/en/jobs",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Arch Capital Group": {
+   "status": "ats_blocked",
+   "website": "archgroup.com",
+   "careers": "https://www.archgroup.com/careers/",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "archgroup.wd1|careers"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Assurant": {
+   "status": "ats_blocked",
+   "website": "assurant.com",
+   "careers": "https://jobs.assurant.com/en/",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "assurant.wd1|assurant_careers"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Autodesk": {
+   "status": "site_blocked",
+   "website": "autodesk.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Bio-Techne": {
+   "status": "site_robots",
+   "website": "bio-techne.com",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "CBRE Group": {
+   "status": "careers_no_ats",
+   "website": "cbre.com",
+   "careers": "https://www.cbre.com/careers",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "CDW Corporation": {
+   "status": "no_careers_page",
+   "website": "cdw.com",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Centene Corporation": {
+   "status": "ats_blocked",
+   "website": "centene.com",
+   "careers": "https://jobs.centene.com/us/en",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "centene.wd5|centene_external"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Cisco": {
+   "status": "careers_no_ats",
+   "website": "cisco.com",
+   "careers": "https://careers.cisco.com/global/en/home",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Cognizant": {
+   "status": "careers_no_ats",
+   "website": "cognizant.com",
+   "careers": "https://careers.cognizant.com/global-en/",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "ConocoPhillips": {
+   "status": "ats_blocked",
+   "website": "conocophillips.com",
+   "careers": "https://careers.conocophillips.com/",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "conocophillips.wd1|external"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Constellation Energy": {
+   "status": "ats_robots_blocked",
+   "website": "constellationenergy.com",
+   "careers": "https://jobs.constellationenergy.com/careers-home",
+   "note": "",
+   "boards": [
+    [
+     "icims",
+     "careers-constellationenergy"
+    ],
+    [
+     "icims",
+     "referral-constellationenergy"
+    ],
+    [
+     "icims",
+     "employees-constellationenergy"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Corpay": {
+   "status": "ats_blocked",
+   "website": "corpay.com",
+   "careers": "https://www.corpay.com/careers",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "corpay.wd103|ext_001"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Danaher Corporation": {
+   "status": "careers_no_ats",
+   "website": "danaher.com",
+   "careers": "https://jobs.danaher.com/global/en",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Dollar Tree": {
+   "status": "site_robots",
+   "website": "dollartree.com",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Dow Inc.": {
+   "status": "careers_no_ats",
+   "website": "dow.com",
+   "careers": "https://corporate.dow.com/en-us/careers.html",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Eaton Corporation": {
+   "status": "site_blocked",
+   "website": "eaton.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Ecolab": {
+   "status": "site_robots",
+   "website": "ecolab.com",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Equinix": {
+   "status": "site_blocked",
+   "website": "equinix.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Everest Group": {
+   "status": "careers_no_ats",
+   "website": "everestglobal.com",
+   "careers": "https://www.everestglobal.com/us-en/career-opportunities/overview",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "FedEx": {
+   "status": "careers_no_ats",
+   "website": "fedex.com",
+   "careers": "https://www.fedex.com/careers",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "FedEx Freight": {
+   "status": "careers_no_ats",
+   "website": "fedex.com",
+   "careers": "https://www.fedex.com/careers",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Ferguson Enterprises": {
+   "status": "site_blocked",
+   "website": "ferguson.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Fidelity National Information Services": {
+   "status": "ats_blocked",
+   "website": "fisglobal.com",
+   "careers": "https://careers.fisglobal.com/us/en",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "fis.wd5|searchjobs"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Fiserv": {
+   "status": "careers_no_ats",
+   "website": "fiserv.com",
+   "careers": "https://careers.fiserv.com/us/en",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Fortinet": {
+   "status": "site_robots",
+   "website": "fortinet.com",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "GE Aerospace": {
+   "status": "careers_no_ats",
+   "website": "geaerospace.com",
+   "careers": "https://careers.geaerospace.com/global/en/home",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Genuine Parts Company": {
+   "status": "site_robots",
+   "website": "genpt.com",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Gilead Sciences": {
+   "status": "ats_blocked",
+   "website": "gilead.com",
+   "careers": "https://www.gilead.com/careers",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "gilead.wd1|gileadcareers"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Global Payments": {
+   "status": "site_blocked",
+   "website": "globalpayments.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Huntington Ingalls Industries": {
+   "status": "careers_no_ats",
+   "website": "hii.com",
+   "careers": "https://www.hii.com/careers",
+   "note": "",
+   "boards": [
+    [
+     "pagelist",
+     "www.hii.com/careers"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "IDEX Corporation": {
+   "status": "careers_no_ats",
+   "website": "idexcorp.com",
+   "careers": "https://idexcorp.com/careers",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Incyte": {
+   "status": "ats_robots_blocked",
+   "website": "incyte.com",
+   "careers": "https://careers.incyte.com/jobs",
+   "note": "",
+   "boards": [
+    [
+     "icims",
+     "globaljobs-incyte"
+    ],
+    [
+     "icims",
+     "careers-incyte"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Invesco": {
+   "status": "ats_blocked",
+   "website": "invesco.com",
+   "careers": "https://careers.invesco.com/",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "invesco.wd1|ivz"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "IQVIA": {
+   "status": "no_careers_page",
+   "website": "iqvia.com",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Johnson & Johnson": {
+   "status": "ats_blocked",
+   "website": "jnj.com",
+   "careers": "https://www.careers.jnj.com/en/",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "jj.wd5|jj"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Lockheed Martin": {
+   "status": "ats_blocked",
+   "website": "lockheedmartin.com",
+   "careers": "https://www.lockheedmartin.com/en-us/careers/index.html",
+   "note": "",
+   "boards": [
+    [
+     "eightfold",
+     "lockheedmartin"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "M&T Bank": {
+   "status": "ats_blocked",
+   "website": "mtb.com",
+   "careers": "https://www.mtb.com/careers",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "mtb.wd5|mtb"
+    ],
+    [
+     "eightfold",
+     "mtb"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Medtronic": {
+   "status": "ats_blocked",
+   "website": "medtronic.com",
+   "careers": "https://www.medtronic.com/en-us/our-company/careers.html",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "medtronic.wd1|medtroniccareers"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "MGM Resorts": {
+   "status": "site_robots",
+   "website": "mgmresorts.com",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Oneok": {
+   "status": "ats_blocked",
+   "website": "oneok.com",
+   "careers": "https://www.oneok.com/careers",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "oneok.wd1|oneok"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Palo Alto Networks": {
+   "status": "ats_blocked",
+   "website": "paloaltonetworks.com",
+   "careers": "https://jobs.paloaltonetworks.com/en/",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "paloaltonetworks.wd5|panwexternalcareers"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Pentair": {
+   "status": "careers_no_ats",
+   "website": "pentair.com",
+   "careers": "https://careers.pentair.com/us/en",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Prudential Financial": {
+   "status": "no_careers_page",
+   "website": "prudential.com",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Republic Services": {
+   "status": "careers_no_ats",
+   "website": "republicservices.com",
+   "careers": "https://jobs.republicservices.com/us/en",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "ResMed": {
+   "status": "site_blocked",
+   "website": "resmed.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "RTX Corporation": {
+   "status": "site_blocked",
+   "website": "rtx.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "ServiceNow": {
+   "status": "site_blocked",
+   "website": "servicenow.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Solventum": {
+   "status": "careers_no_ats",
+   "website": "solventum.com",
+   "careers": "https://www.solventum.com/en-us/home/our-company/careers/",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Stryker Corporation": {
+   "status": "ats_blocked",
+   "website": "stryker.com",
+   "careers": "https://careers.stryker.com:443/",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "stryker.wd1|strykercareers"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Sysco": {
+   "status": "careers_no_ats",
+   "website": "sysco.com",
+   "careers": "https://careers.sysco.com/en",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "United Rentals": {
+   "status": "site_blocked",
+   "website": "unitedrentals.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Visa Inc.": {
+   "status": "ats_blocked",
+   "website": "visa.com",
+   "careers": "https://corporate.visa.com/en/careers.html",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "visa.wd5|visa"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Wabtec": {
+   "status": "no_careers_page",
+   "website": "wabteccorp.com",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Welltower": {
+   "status": "careers_no_ats",
+   "website": "welltower.com",
+   "careers": "https://welltower.com/careers/",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "psi20": {
@@ -4946,6 +5611,38 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "BASF": {
+   "status": "careers_no_ats",
+   "website": "basf.com",
+   "careers": "https://www.basf.com/us/en/careers",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "GEA Group": {
+   "status": "careers_no_ats",
+   "website": "gea.com",
+   "careers": "https://www.gea.com/en/careers/",
+   "note": "",
+   "boards": [
+    [
+     "pagelist",
+     "www.gea.com/en/careers"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Siemens": {
+   "status": "careers_no_ats",
+   "website": "siemens.com",
+   "careers": "https://www.siemens.com/en-us/company/jobs/",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "nikkei225": {
@@ -6777,6 +7474,147 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Subaru": {
+   "status": "careers_no_ats",
+   "website": "subaru.co.jp",
+   "careers": "https://www.subaru.co.jp/recruit/careers/",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Fujifilm Holdings": {
+   "status": "careers_no_ats",
+   "website": "holdings.fujifilm.com",
+   "careers": "https://holdings.fujifilm.com/ja/about/careers",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Canon Inc.": {
+   "status": "site_robots",
+   "website": "canon",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Ricoh": {
+   "status": "careers_no_ats",
+   "website": "ricoh.com",
+   "careers": "https://www.ricoh.com/about/jobs",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Sony": {
+   "status": "site_blocked",
+   "website": "sony.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "T&D Holdings": {
+   "status": "no_website_found",
+   "website": "",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Eisai Co.": {
+   "status": "site_robots",
+   "website": "eisai.com",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Shionogi": {
+   "status": "ats",
+   "website": "shionogi.com",
+   "careers": "https://www.shionogi.com/us/en/careers.html",
+   "note": "",
+   "boards": [
+    [
+     "icims",
+     "careers-shionogi"
+    ],
+    [
+     "icims",
+     "careers-shionogicanada"
+    ]
+   ],
+   "read": [
+    [
+     "icims",
+     "careers-shionogi",
+     33
+    ]
+   ],
+   "checked": "2026-12-02"
+  },
+  "Hoya Corporation": {
+   "status": "no_careers_page",
+   "website": "hoya.com",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Bridgestone": {
+   "status": "careers_no_ats",
+   "website": "bridgestone.com",
+   "careers": "https://www.bridgestone.com/",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Dentsu": {
+   "status": "site_robots",
+   "website": "group.dentsu.com",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Rakuten": {
+   "status": "no_careers_page",
+   "website": "rakuten.co.jp",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Trend Micro": {
+   "status": "ats_blocked",
+   "website": "trendmicro.com",
+   "careers": "https://www.trendmicro.com/en_us/about/careers.html",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "trendmicro.wd3|external"
+    ],
+    [
+     "workday",
+     "trendmicro.wd3|external_trendlife"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "nifty50": {
@@ -7232,6 +8070,24 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Infosys": {
+   "status": "site_blocked",
+   "website": "infosys.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Tata Steel": {
+   "status": "careers_no_ats",
+   "website": "tatasteel.com",
+   "careers": "https://www.tatasteel.com/careers/",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "ftse100": {
@@ -8086,6 +8942,83 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Admiral Group": {
+   "status": "site_blocked",
+   "website": "admiralgroup.co.uk",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Computacenter": {
+   "status": "site_blocked",
+   "website": "computacenter.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Experian": {
+   "status": "no_careers_page",
+   "website": "experian.com",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "GSK plc": {
+   "status": "careers_no_ats",
+   "website": "gsk.com",
+   "careers": "https://www.gsk.com:443/en-gb/careers/",
+   "note": "",
+   "boards": [
+    [
+     "pagelist",
+     "www.gsk.com/en-gb/careers/featured-careers/a-career-in-data"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "IMI": {
+   "status": "site_blocked",
+   "website": "imiplc.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Smiths Group": {
+   "status": "site_blocked",
+   "website": "smiths.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Unilever": {
+   "status": "site_blocked",
+   "website": "unilever.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Vodafone Group": {
+   "status": "site_blocked",
+   "website": "vodafone.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "cac40": {
@@ -8439,6 +9372,33 @@
    ],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Orange": {
+   "status": "careers_no_ats",
+   "website": "orange.com",
+   "careers": "https://www.orange.com/careers",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Thales": {
+   "status": "site_blocked",
+   "website": "thalesgroup.com",
+   "careers": "",
+   "note": "HTTP 200 bot challenge",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Veolia": {
+   "status": "site_blocked",
+   "website": "veolia.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "ftsemib": {
@@ -8825,6 +9785,24 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Banca Generali": {
+   "status": "site_blocked",
+   "website": "bancagenerali.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Pirelli & C.": {
+   "status": "site_unreachable",
+   "website": "pirelli.com",
+   "careers": "",
+   "note": "HTTP 0 ReadTimeout",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "tsx60": {
@@ -9299,6 +10277,58 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Brookfield Corporation": {
+   "status": "ats_blocked",
+   "website": "brookfield.com",
+   "careers": "https://www.brookfield.com/careers/life-at-brookfield",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "brookfield.wd5|brookfield"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Brookfield Infrastructure Partners L.P.": {
+   "status": "site_blocked",
+   "website": "bip.brookfield.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Fortis Inc.": {
+   "status": "careers_no_ats",
+   "website": "fortisinc.com",
+   "careers": "https://fortisinc.com/careers",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Shopify Inc.": {
+   "status": "careers_page_list",
+   "website": "shopify.com",
+   "careers": "https://www.shopify.com/careers",
+   "note": "",
+   "boards": [
+    [
+     "pagelist",
+     "www.shopify.com/careers"
+    ]
+   ],
+   "read": [
+    [
+     "pagelist",
+     "www.shopify.com/careers",
+     18
+    ]
+   ],
+   "checked": "2026-12-02"
   }
  },
  "ibex35": {
@@ -13279,6 +14309,80 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Austal": {
+   "status": "careers_no_ats",
+   "website": "austal.com",
+   "careers": "https://careers.austal.com/",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "News Corp Class B": {
+   "status": "careers_no_ats",
+   "website": "newscorp.com",
+   "careers": "https://careers.newscorp.com/",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Ramsay Health Care": {
+   "status": "careers_no_ats",
+   "website": "ramsayhealth.com",
+   "careers": "https://www.ramsayhealth.com/en/people-and-careers/job-search/",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "ResMed": {
+   "status": "site_blocked",
+   "website": "resmed.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Seek": {
+   "status": "site_blocked",
+   "website": "au.seek.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Westpac": {
+   "status": "ats",
+   "website": "westpac.com.au",
+   "careers": "https://www.westpac.com.au/about-westpac/careers/?wbc-vnty=www.westpac.com.au/careers",
+   "note": "",
+   "boards": [
+    [
+     "oracle",
+     "ebuu.fa.ap1.oraclecloud.com|CX"
+    ]
+   ],
+   "read": [
+    [
+     "oracle",
+     "ebuu.fa.ap1.oraclecloud.com|CX",
+     157
+    ]
+   ],
+   "checked": "2026-12-02"
+  },
+  "Block, Inc.": {
+   "status": "careers_no_ats",
+   "website": "block.xyz",
+   "careers": "https://block.xyz/careers/jobs",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "lq45": {
@@ -13679,6 +14783,15 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Unilever Indonesia Tbk.": {
+   "status": "site_blocked",
+   "website": "unilever.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "aex": {
@@ -13867,6 +14980,35 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Philips": {
+   "status": "careers_no_ats",
+   "website": "philips.com",
+   "careers": "https://www.careers.philips.com/global/en",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Randstad": {
+   "status": "careers_page_list",
+   "website": "randstad.com",
+   "careers": "https://www.randstad.com/jobs/",
+   "note": "",
+   "boards": [
+    [
+     "pagelist",
+     "www.randstad.com/jobs"
+    ]
+   ],
+   "read": [
+    [
+     "pagelist",
+     "www.randstad.com/jobs",
+     4
+    ]
+   ],
+   "checked": "2026-12-02"
   }
  },
  "smi": {
@@ -13995,6 +15137,56 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Roche Holding AG": {
+   "status": "careers_no_ats",
+   "website": "roche.com",
+   "careers": "https://careers.roche.com/global/en",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "ABB Ltd": {
+   "status": "site_robots",
+   "website": "abb",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Lonza Group AG": {
+   "status": "site_blocked",
+   "website": "lonza.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Alcon Inc": {
+   "status": "ats_blocked",
+   "website": "alcon.com",
+   "careers": "https://www.alcon.com/careers/",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "alcon.wd5|careers_alcon"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Sika AG": {
+   "status": "careers_no_ats",
+   "website": "sika.com",
+   "careers": "https://www.sika.com/en/career.html",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "wig20": {
@@ -14179,6 +15371,15 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Allegro": {
+   "status": "site_blocked",
+   "website": "allegro.pl",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "bel20": {
@@ -14359,6 +15560,15 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Azelis Group": {
+   "status": "no_website_found",
+   "website": "",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "omxs30": {
@@ -14592,6 +15802,67 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "ABB Ltd": {
+   "status": "site_robots",
+   "website": "abb",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Hexagon B": {
+   "status": "careers_no_ats",
+   "website": "hexagon.com",
+   "careers": "https://hexagon.com/about/careers",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Investor B": {
+   "status": "site_blocked",
+   "website": "investorab.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Saab B": {
+   "status": "careers_page_list",
+   "website": "saab.com",
+   "careers": "https://www.saab.com/career",
+   "note": "",
+   "boards": [
+    [
+     "pagelist",
+     "www.saab.com/career/job-opportunities"
+    ]
+   ],
+   "read": [
+    [
+     "pagelist",
+     "www.saab.com/career/job-opportunities",
+     211
+    ]
+   ],
+   "checked": "2026-12-02"
+  },
+  "SCA B": {
+   "status": "careers_no_ats",
+   "website": "sca.com",
+   "careers": "https://www.sca.com/sv/karriar/",
+   "note": "",
+   "boards": [
+    [
+     "pagelist",
+     "jobs.sca.com/search"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "iseq20": {
@@ -15033,6 +16304,87 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Bezeq": {
+   "status": "careers_no_ats",
+   "website": "bezeq.co.il",
+   "careers": "https://www.bezeq.co.il/career_new/",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "First International Bank of Israel": {
+   "status": "careers_no_ats",
+   "website": "fibi.co.il",
+   "careers": "https://www.fibi.co.il/careers",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Israel Discount Bank": {
+   "status": "careers_no_ats",
+   "website": "discountbank.co.il",
+   "careers": "https://www.discountbank.co.il/careers",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Harel Insurance": {
+   "status": "careers_no_ats",
+   "website": "harel-group.co.il",
+   "careers": "https://www.harel-group.co.il/careers",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Bank Leumi": {
+   "status": "careers_no_ats",
+   "website": "leumi.co.il",
+   "careers": "https://www.leumi.co.il/he/about-leumi/Career",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Migdal Insurance": {
+   "status": "site_robots",
+   "website": "migdalholdings.co.il",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Mizrahi-Tefahot Bank": {
+   "status": "no_careers_page",
+   "website": "mizrahi-tefahot.co.il",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Menora Mivtachim": {
+   "status": "careers_no_ats",
+   "website": "menoramivt.co.il",
+   "careers": "https://www.menoramivt.co.il/job-posting/jobs",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Shufersal": {
+   "status": "site_robots",
+   "website": "shufersal.co.il",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "atx": {
@@ -15226,6 +16578,15 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Raiffeisen International": {
+   "status": "careers_no_ats",
+   "website": "rbinternational.com",
+   "careers": "https://www.rbinternational.com/de/raiffeisen/karriere.html",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "sti": {
@@ -16002,6 +17363,20 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Osotspa": {
+   "status": "ats_blocked",
+   "website": "osotspa.com",
+   "careers": "https://www.osotspa.com/en/careers/life-at-osotspa",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "osp.wd102|osotspacareers"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "obx": {
@@ -16256,6 +17631,15 @@
    ],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Storebrand": {
+   "status": "careers_no_ats",
+   "website": "storebrand.com",
+   "careers": "https://www.storebrand.com:443/careers",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "psei": {
@@ -16794,6 +18178,38 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "DSV": {
+   "status": "careers_no_ats",
+   "website": "dsv.com",
+   "careers": "https://www.dsv.com/en/careers",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "ISS": {
+   "status": "careers_no_ats",
+   "website": "issworld.com",
+   "careers": "https://jobs.issworld.com/search/?createNewAlert=false",
+   "note": "",
+   "boards": [
+    [
+     "pagelist",
+     "www.issworld.com/careers/technology"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Rockwool International": {
+   "status": "site_robots",
+   "website": "rockwoolgroup.com",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "klci": {
@@ -17057,6 +18473,15 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "CIMB GROUP HOLDINGS BERHAD": {
+   "status": "no_website_found",
+   "website": "",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "colcap": {
@@ -17887,6 +19312,87 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Cheung Kong Infrastructure Holdings Limited": {
+   "status": "no_careers_page",
+   "website": "cki.com.hk",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "China Resources Land Limited": {
+   "status": "site_robots",
+   "website": "crland.com.hk",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "CK Hutchison Holdings Limited": {
+   "status": "careers_no_ats",
+   "website": "ckh.com.hk",
+   "careers": "https://www.ckh.com.hk/en/about/career.php",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "MTR Corporation Ltd": {
+   "status": "careers_no_ats",
+   "website": "mtr.com.hk",
+   "careers": "https://www.mtr.com.hk/careers/",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Geely Auto": {
+   "status": "no_careers_page",
+   "website": "geelyauto.com.hk",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "China Resources Beer": {
+   "status": "site_robots",
+   "website": "crbeer.com.hk",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Midea Group": {
+   "status": "no_website_found",
+   "website": "",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "WuXi AppTec": {
+   "status": "careers_no_ats",
+   "website": "wuxiapptec.com",
+   "careers": "https://wuxiapptec.com/careers/talent",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Haier": {
+   "status": "careers_no_ats",
+   "website": "haier.com",
+   "careers": "https://www.haier.com/careers/",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "jse40": {
@@ -18261,6 +19767,15 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Prosus": {
+   "status": "site_blocked",
+   "website": "prosus.com",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "kse100": {
@@ -19124,6 +20639,38 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Abbott": {
+   "status": "ats_blocked",
+   "website": "abbott.com",
+   "careers": "https://www.abbott.com/en-us/careers",
+   "note": "",
+   "boards": [
+    [
+     "workday",
+     "abbott.wd5|abbottcareers"
+    ]
+   ],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "GSK": {
+   "status": "careers_no_ats",
+   "website": "pk.gsk.com",
+   "careers": "https://pk.gsk.com/en-pk/careers/",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Systems Limited": {
+   "status": "careers_no_ats",
+   "website": "systemsltd.com",
+   "careers": "https://www.systemsltd.com/careers",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "omxh25": {
@@ -19895,6 +21442,35 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Sanford Limited": {
+   "status": "no_website_found",
+   "website": "",
+   "careers": "",
+   "note": "",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
+  },
+  "Westpac Banking Corporation": {
+   "status": "ats",
+   "website": "westpac.com.au",
+   "careers": "https://www.westpac.com.au/about-westpac/careers/?wbc-vnty=www.westpac.com.au/careers",
+   "note": "",
+   "boards": [
+    [
+     "oracle",
+     "ebuu.fa.ap1.oraclecloud.com|CX"
+    ]
+   ],
+   "read": [
+    [
+     "oracle",
+     "ebuu.fa.ap1.oraclecloud.com|CX",
+     157
+    ]
+   ],
+   "checked": "2026-12-02"
   }
  },
  "athex": {
@@ -20128,6 +21704,15 @@
    "boards": [],
    "read": [],
    "checked": "2026-11-11"
+  },
+  "Alpha Bank": {
+   "status": "site_blocked",
+   "website": "alpha.gr",
+   "careers": "",
+   "note": "HTTP 403 forbidden",
+   "boards": [],
+   "read": [],
+   "checked": "2026-12-02"
   }
  },
  "bux": {
