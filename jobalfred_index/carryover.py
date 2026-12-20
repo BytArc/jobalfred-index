@@ -21,7 +21,8 @@ from .adapters import SOURCES
 from .discovery import classify
 from .state import State, fetched_ts
 
-MAX_DAYS = 14   # was 3: three days of refusals emptied the carry-over and the guard then refused every night (15 to 20 Nov 2026)
+MAX_DAYS = 14   # the nightly passes --carry-days 3 since 20 Dec 2026 (owner: only roles that are still open); the publish guard
+                # now lets a fresh build replace a stale index, so a short window no longer blocks every night
 # subdomain boards: the first label of the host is the tenant key
 SUBDOMAIN = {"gupy.io": "gupy", "recruitee.com": "recruitee", "teamtailor.com": "teamtailor", "bamboohr.com": "bamboohr",
              "breezy.hr": "breezy", "applytojob.com": "jazzhr", "pinpointhq.com": "pinpoint", "jobs.personio.de": "personio",

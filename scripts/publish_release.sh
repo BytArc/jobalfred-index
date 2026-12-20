@@ -7,13 +7,25 @@ TAG="index-latest"
 if ! gh release view "$TAG" >/dev/null 2>&1; then
   gh release create "$TAG" --title "Job index (latest)" --notes "Built by .github/workflows/index.yml. See manifest.json." --latest=false
 fi
-# a bad run must not replace a good index: refuse anything under 80% of what is published
-# (GitHub's servers can be blocked by sites that answer other machines). FORCE_PUBLISH=1 overrides it.
-new_total=$(python3 -c "import json; print(json.load(open('$DIST/manifest.json'))['total'])")
-old_total=$( (gh release download "$TAG" --pattern manifest.json --output - 2>/dev/null || echo '{}') | python3 -c "import json,sys; print(json.load(sys.stdin).get('total', 0))")
+# a bad run must not replace a good index: refuse anything under 80% of what is published (GitHub's servers can be blocked by
+# sites that answer other machines). But a published index older than STALE_DAYS (3) is always replaced: its roles were read
+# that long ago and many have closed since, and showing closed roles is worse than showing fewer (from 26 Nov to 20 Dec 2026 this
+# guard kept a 25 Nov index live while every night built a fresh one). FORCE_PUBLISH=1 overrides the guard.
+read -r new_total old_total old_age <<EOF_GUARD
+$( (gh release download "$TAG" --pattern manifest.json --output - 2>/dev/null || echo '{}') | python3 -c "
+import json, sys, time, calendar
+old = json.load(sys.stdin); new = json.load(open('$DIST/manifest.json'))
+built = old.get('built', '')
+age = (time.time() - calendar.timegm(time.strptime(built, '%Y-%m-%dT%H:%M:%SZ'))) / 86400 if built else 0
+print(new['total'], old.get('total', 0), int(age))")
+EOF_GUARD
 if [ "${FORCE_PUBLISH:-0}" != "1" ] && [ "$old_total" -gt 0 ] && [ "$new_total" -lt $((old_total * 8 / 10)) ]; then
-  echo "Refusing to publish: $new_total roles against $old_total already published." >&2
-  exit 1
+  if [ "$old_age" -ge "${STALE_DAYS:-3}" ]; then
+    echo "Publishing $new_total roles over $old_total: the published index is $old_age days old, and old roles are closed roles."
+  else
+    echo "Refusing to publish: $new_total roles against $old_total already published." >&2
+    exit 1
+  fi
 fi
 # upload shards first and the manifest last, so a reader never sees a manifest that points at missing files
 gh release upload "$TAG" "$DIST"/*.json.gz "$TENANTS" --clobber
