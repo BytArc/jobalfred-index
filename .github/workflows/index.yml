@@ -49,11 +49,14 @@ jobs:
           mkdir -p feed
           gh release download aws-feed --pattern "feed-*.jsonl.gz" --dir feed --clobber || echo "no feed; Workday and Oracle are fetched here"
 
+      # --host-pace: Workable (one host for every customer) and Recruitee answer 429 at the default pace and the whole family is then
+      # skipped for the run (19 Dec 2026: 72 of 8,376 and 12 of 6,522 tenants read); read them slowly in the time the run has left over
       # --checkpoint-minutes: no snapshot builds while fetching; each one labelled every row on the main thread and slowed the fetch
       - name: Build the index
         run: >-
           python -u -m jobalfred_index run --minutes 315 --discover-minutes 40 --crawls 4 --out dist --checkpoint-minutes 100000
           --extra-tenants data/companies/tenants.json --carry-over prev --carry-days 3 --feed feed
+          --host-pace apply.workable.com=2.2:1 --host-pace .recruitee.com=1.0:2
 
       - name: Publish release assets
         run: bash scripts/publish_release.sh dist data/tenants.json.gz work
